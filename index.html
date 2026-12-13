@@ -163,6 +163,7 @@
   .field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:5px}
   .field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:1rem;padding:12px 14px;border-radius:13px;border:1.5px solid #d5e6e2;background:var(--cream);color:var(--ink);transition:border .2s,box-shadow .2s}
   .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(79,179,179,.18)}
+  .req{color:#d64545;font-weight:800}
   .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   form .btn{width:100%;justify-content:center;margin-top:4px}
 
@@ -455,8 +456,8 @@
       <h3>השאירו פרטים</h3>
       <p>ההודעה תישלח אליי בוואטסאפ, ואחזור אליכם בהקדם.</p>
       <div class="row2">
-        <div class="field"><label for="fName">שם מלא</label><input id="fName" name="name" required autocomplete="name"></div>
-        <div class="field"><label for="fPhone">טלפון</label><input id="fPhone" name="phone" type="tel" required autocomplete="tel" inputmode="tel"></div>
+        <div class="field"><label for="fName">שם מלא <span class="req" aria-hidden="true">*</span></label><input id="fName" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="fPhone">טלפון <span class="req" aria-hidden="true">*</span></label><input id="fPhone" name="phone" type="tel" required autocomplete="tel" inputmode="tel"></div>
       </div>
       <div class="field">
         <label for="fTopic">במה אפשר לעזור?</label>
