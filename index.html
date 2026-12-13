@@ -462,7 +462,7 @@
       <p>ההודעה תישלח אליי בוואטסאפ, ואחזור אליכם בהקדם.</p>
       <div class="row2">
         <div class="field"><label for="fName">שם מלא <span class="req" aria-hidden="true">*</span></label><input id="fName" name="name" required autocomplete="name"></div>
-        <div class="field"><label for="fPhone">טלפון <span class="req" aria-hidden="true">*</span></label><input id="fPhone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="05X-XXXXXXX" dir="ltr" aria-describedby="phoneErr"><span class="err" id="phoneErr" role="alert"></span></div>
+        <div class="field"><label for="fPhone">טלפון <span class="req" aria-hidden="true">*</span></label><input id="fPhone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" dir="ltr" aria-describedby="phoneErr"><span class="err" id="phoneErr" role="alert"></span></div>
       </div>
       <div class="field">
         <label for="fTopic">במה אפשר לעזור? <span class="req" aria-hidden="true">*</span></label>
@@ -609,7 +609,7 @@
     const phoneOk = validPhone(phone);
     [f.name, f.topic].forEach(el => el.style.borderColor = el.value.trim() ? "" : "#e07a5f");
     f.phone.style.borderColor = phoneOk ? "" : "#e07a5f";
-    phoneErr.textContent = phoneOk ? "" : (phone ? "נא להזין מספר טלפון תקין, למשל 05X-XXXXXXX" : "נא להזין מספר טלפון");
+    phoneErr.textContent = phoneOk ? "" : "נא להזין מספר טלפון תקין";
     if (!name || !phoneOk || !topic) { (!name ? f.name : !phoneOk ? f.phone : f.topic).focus(); return; }
     const msg = `שלום עדינה 🌿\nשם: ${name}\nטלפון: ${phone}\nנושא: ${f.topic.value}` + (f.msg.value.trim() ? `\nהודעה: ${f.msg.value.trim()}` : "");
     window.open(waLink(msg), "_blank", "noopener");
