@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הכוח לצמוח | עדינה מסטבאום – טיפול רגשי הוליסטי בשדרות</title>
+<meta name="description" content="הכוח לצמוח – קליניקה לטיפול רגשי הוליסטי ושחרור חסימות בתת המודע בשיטת הקינסיולוגיה. טיפולים לנשים ונערות בשדרות ובזום, סדנאות, קורסים, ספרים וערכת קלפים טיפוליים.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="הכוח לצמוח | עדינה מסטבאום – טיפול רגשי הוליסטי">
+<meta property="og:description" content="שחרור חסימות בתת המודע בשיטת הקינסיולוגיה. טיפולים בשדרות ובזום, סדנאות, קורסים, ספרים וערכת קלפים.">
+<meta property="og:url" content="https://hakoachlitzmoach.vercel.app/">
+<meta property="og:image" content="https://hakoachlitzmoach.vercel.app/images/book-tzmichat.jpg">
+<meta name="theme-color" content="#24525b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23cfe58a'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle'%3E%F0%9F%8C%B1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Karantina:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sky:#8fd3d1; --sky-soft:#d6f0ec; --aqua:#4fb3b3;
+    --lime:#cfe58a; --lime-soft:#eef6d2;
+    --leaf:#6fae3f; --leaf-deep:#4c8a2a;
+    --ink:#24525b; --ink-soft:#4d7279;
+    --cream:#fbfdf6;
+    --shadow:0 18px 50px -22px rgba(36,82,91,.38);
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Heebo",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7;font-size:17px;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1120px,92vw);margin-inline:auto}
+  section{padding:84px 0;position:relative}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.88rem;color:var(--leaf-deep);background:var(--lime-soft);padding:5px 15px;border-radius:999px;margin-bottom:14px}
+  .eyebrow svg{width:15px;height:15px}
+  h1,h2,h3{line-height:1.25;color:var(--ink);font-weight:800}
+  h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:14px}
+  h3{font-size:1.25rem;margin-bottom:8px}
+  .lead{font-size:1.1rem;color:var(--ink-soft);max-width:640px}
+  .center{text-align:center}.center .lead{margin-inline:auto}
+  .head{margin-bottom:44px}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-family:inherit;font-weight:700;font-size:1rem;padding:14px 28px;border-radius:999px;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+  .btn svg{width:19px;height:19px}
+  .btn-primary{background:linear-gradient(135deg,var(--leaf),var(--leaf-deep));color:#fff;box-shadow:0 12px 26px -12px rgba(76,138,42,.65)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px rgba(76,138,42,.75)}
+  .btn-ghost{background:rgba(255,255,255,.8);color:var(--ink);border:1.5px solid rgba(36,82,91,.18)}
+  .btn-ghost:hover{background:#fff}
+  .chip{display:inline-block;background:#fff;border:1.5px solid #d9eccf;border-radius:999px;padding:6px 15px;font-size:.9rem;font-weight:500;color:var(--ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+
+  /* NAV */
+  .nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,padding .3s;padding:16px 0}
+  .nav.scrolled{background:rgba(251,253,246,.94);backdrop-filter:blur(12px);box-shadow:0 6px 24px -14px rgba(36,82,91,.35);padding:9px 0}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem}
+  .logo-mark{width:42px;height:42px;border-radius:50%;background:linear-gradient(160deg,var(--sky),var(--lime));display:grid;place-items:center;box-shadow:inset 0 0 0 3px rgba(255,255,255,.6)}
+  .logo-mark svg{width:24px;height:24px;color:var(--leaf-deep)}
+  .logo small{display:block;font-size:.7rem;font-weight:500;color:var(--ink-soft);margin-top:-2px}
+  .nav-links{display:flex;gap:26px;font-weight:500;font-size:.97rem}
+  .nav-links a{position:relative;padding:4px 0}
+  .nav-links a::after{content:"";position:absolute;bottom:-2px;right:0;width:0;height:2px;background:var(--leaf);transition:width .3s}
+  .nav-links a:hover::after{width:100%}
+  .nav .btn{padding:9px 20px;font-size:.93rem}
+  .burger{display:none;background:none;border:0;cursor:pointer;color:var(--ink)}
+  .burger svg{width:30px;height:30px}
+
+  /* HERO */
+  .hero{padding:140px 0 150px;background:linear-gradient(180deg,#7fcfd0 0%,#a9dcd0 38%,#d4ea9c 78%,#e7f2b8 100%);overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 22%,rgba(255,255,255,.5),transparent 40%),radial-gradient(circle at 85% 70%,rgba(255,255,255,.3),transparent 45%)}
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}
+  .hero h1{font-size:clamp(2.3rem,4.8vw,3.8rem);margin-bottom:20px;letter-spacing:-.01em}
+  .hero h1 .brand{display:block;font-family:"Karantina",sans-serif;font-weight:700;font-size:1.3em;color:var(--leaf-deep);line-height:.95;margin-bottom:4px}
+  .hero .lead{color:#2f5d63;font-size:1.18rem;margin-bottom:30px}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:24px;margin-top:34px;font-weight:500;color:#2f5d63}
+  .hero-meta div{display:flex;align-items:center;gap:8px}
+  .hero-meta svg{width:21px;height:21px;color:var(--leaf-deep)}
+  .hero-visual{position:relative;height:480px}
+  .hero-visual .book{position:absolute;width:60%;top:4%;right:8%;border-radius:6px 14px 14px 6px;box-shadow:-18px 30px 60px -18px rgba(36,82,91,.55);transform:rotate(-4deg);z-index:3}
+  .hero-visual .hcard{position:absolute;width:28%;border-radius:14px;box-shadow:var(--shadow);border:4px solid #fff}
+  .hero-visual .c1{left:4%;top:2%;transform:rotate(-11deg);z-index:2}
+  .hero-visual .c2{left:15%;bottom:0;transform:rotate(7deg);z-index:4}
+  .clouds{position:absolute;bottom:-2px;left:0;width:100%;height:150px;z-index:1;pointer-events:none}
+
+  /* ABOUT */
+  .about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+  .about-card{background:linear-gradient(160deg,var(--sky-soft),var(--lime-soft));border-radius:30px;padding:40px 36px;box-shadow:var(--shadow)}
+  .about-card .quote{font-size:1.35rem;font-weight:500;line-height:1.6}
+  .about-card .quote::before{content:"”";display:block;font-size:4.5rem;line-height:.6;color:var(--leaf);font-family:Georgia,serif;margin-bottom:12px}
+  .about-card .sig{margin-top:20px;font-weight:800;font-size:1.1rem}
+  .about-card .sig small{display:block;font-weight:400;color:var(--ink-soft);font-size:.93rem}
+  .about-text p{margin-bottom:14px;color:var(--ink-soft)}
+  .about-text .chips{margin-top:22px}
+
+  /* TREATMENT */
+  .treatment{background:linear-gradient(180deg,#fff,var(--sky-soft))}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .step{background:#fff;border-radius:22px;padding:30px 26px;box-shadow:var(--shadow)}
+  .step .num{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--sky),var(--lime));display:grid;place-items:center;font-weight:800;font-size:1.25rem;margin-bottom:16px}
+  .step p{color:var(--ink-soft);font-size:.98rem}
+  .info-strip{margin-top:34px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);color:#fff;border-radius:24px;overflow:hidden}
+  .info-strip div{padding:22px 18px;text-align:center;border-inline-start:1px solid rgba(255,255,255,.12)}
+  .info-strip div:first-child{border:0}
+  .info-strip svg{width:26px;height:26px;color:var(--lime);margin:0 auto 8px}
+  .info-strip b{display:block;font-size:1.15rem}
+  .info-strip span{font-size:.9rem;opacity:.8}
+
+  /* LEARN (workshops + courses) */
+  .learn-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .panel{background:#fff;border-radius:28px;padding:38px 34px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .panel .ic{width:50px;height:50px;border-radius:15px;background:linear-gradient(135deg,var(--sky),var(--lime));display:grid;place-items:center;margin-bottom:18px}
+  .panel .ic svg{width:25px;height:25px}
+  .panel > p{color:var(--ink-soft);margin-bottom:18px}
+  .panel .chips{margin-bottom:26px}
+  .panel .chip{background:var(--cream)}
+  .panel .btn{margin-top:auto;align-self:flex-start}
+  .clist{list-style:none;margin-bottom:26px}
+  .clist li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid #e6efe9}
+  .clist li:last-child{border:0}
+  .clist i{flex:none;width:36px;height:36px;border-radius:11px;background:var(--sky-soft);color:var(--aqua);display:grid;place-items:center;font-style:normal}
+  .clist i svg{width:18px;height:18px}
+  .clist b{display:block}
+  .clist span{color:var(--ink-soft);font-size:.94rem}
+  .soon{display:inline-block;background:var(--lime);color:var(--leaf-deep);font-size:.74rem;font-weight:800;padding:1px 10px;border-radius:999px;margin-inline-start:6px;vertical-align:middle}
+
+  /* SHOP */
+  .shop{background:linear-gradient(180deg,var(--lime-soft) 0%,var(--cream) 100%)}
+  .shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .product{background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s}
+  .product:hover{transform:translateY(-5px);box-shadow:0 26px 60px -24px rgba(36,82,91,.45)}
+  .product .thumb{height:280px;display:grid;place-items:center;background:linear-gradient(160deg,var(--sky-soft),var(--lime-soft));position:relative;overflow:hidden}
+  .product .thumb img.cover{height:236px;width:auto;max-width:none;border-radius:5px;box-shadow:0 18px 36px -14px rgba(36,82,91,.55);transition:transform .5s var(--ease)}
+  .product:hover .thumb img.cover{transform:scale(1.04)}
+  .tag{position:absolute;top:16px;right:16px;background:var(--leaf);color:#fff;font-size:.78rem;font-weight:800;padding:4px 12px;border-radius:999px;z-index:2}
+  .tag.alt{background:#fff;color:var(--ink);right:auto;left:16px}
+  .product .body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+  .product .kind{font-size:.85rem;font-weight:700;color:var(--aqua);margin-bottom:4px}
+  .product p{color:var(--ink-soft);font-size:.96rem;flex:1;margin-bottom:20px}
+  .product .btn{width:100%;justify-content:center}
+  .fan{position:relative;width:100%;height:100%}
+  .fan img{position:absolute;width:22%;bottom:12%;left:50%;border-radius:9px;border:3px solid #fff;box-shadow:0 10px 24px -10px rgba(36,82,91,.6);transform-origin:50% 120%;transition:transform .6s var(--ease)}
+  .shop-note{text-align:center;margin-top:28px;color:var(--ink-soft);font-size:.95rem}
+
+  /* CONTACT */
+  .contact{background:linear-gradient(180deg,var(--cream),var(--sky-soft))}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:start}
+  .contact-info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+  .ci{display:flex;gap:12px;align-items:flex-start;background:#fff;padding:16px;border-radius:16px;box-shadow:0 8px 26px -20px rgba(36,82,91,.5)}
+  .ci .ic{flex:none;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--sky),var(--lime));display:grid;place-items:center}
+  .ci .ic svg{width:20px;height:20px}
+  .ci b{display:block;font-size:.95rem}
+  .ci span{color:var(--ink-soft);font-size:.9rem;line-height:1.45;display:block}
+  form{background:#fff;border-radius:28px;padding:36px;box-shadow:var(--shadow)}
+  form h3{font-size:1.5rem}
+  form > p{color:var(--ink-soft);margin-bottom:20px;font-size:.96rem}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:5px}
+  .field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:1rem;padding:12px 14px;border-radius:13px;border:1.5px solid #d5e6e2;background:var(--cream);color:var(--ink);transition:border .2s,box-shadow .2s}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(79,179,179,.18)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  form .btn{width:100%;justify-content:center;margin-top:4px}
+
+  footer{background:var(--ink);color:rgba(255,255,255,.72);font-size:.95rem;position:relative;overflow:hidden}
+  footer::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--sky),var(--lime),var(--leaf))}
+  .f-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr .8fr;gap:44px;padding:64px 0 44px}
+  footer .logo{color:#fff;margin-bottom:16px}
+  footer .logo small{color:rgba(255,255,255,.6)}
+  .f-about{line-height:1.7;max-width:300px;margin-bottom:20px}
+  .f-social{display:flex;gap:10px}
+  .f-social a{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;transition:background .25s}
+  .f-social a:hover{background:var(--leaf)}
+  .f-social svg{width:19px;height:19px;color:#fff}
+  footer h4{color:#fff;font-size:1.02rem;font-weight:700;margin-bottom:18px;position:relative;padding-bottom:10px}
+  footer h4::after{content:"";position:absolute;bottom:0;right:0;width:28px;height:3px;border-radius:3px;background:var(--lime)}
+  .f-list{list-style:none;display:grid;gap:13px}
+  .f-list li{display:flex;gap:11px;align-items:flex-start;line-height:1.5}
+  .f-list svg{flex:none;width:18px;height:18px;margin-top:2px;color:var(--lime)}
+  .f-list a{transition:color .2s}
+  .f-list a:hover{color:#fff}
+  .f-hours{display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+  .f-hours b{color:#fff;font-weight:500}
+  .f-bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px 0 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:.86rem;color:rgba(255,255,255,.55)}
+  .credit{font-size:.8rem;letter-spacing:.02em;color:rgba(255,255,255,.6)}
+  .credit a{color:var(--lime);text-decoration:none;border-bottom:1px solid rgba(207,229,138,.4);padding-bottom:1px;transition:border-color .2s,color .2s}
+  .credit a:hover,.credit a:focus-visible{color:#fff;border-color:var(--lime)}
+
+  .wa-float{position:fixed;left:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.7);transition:transform .25s}
+  .wa-float:hover{transform:scale(1.07)}
+  .wa-float svg{width:30px;height:30px;color:#fff}
+
+  /* ===== Scroll animations (crisp, no floating) ===== */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  /* headings: each word rises from behind a clean mask */
+  .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+  .w > span{display:inline-block;transform:translateY(105%);transition:transform .9s var(--ease);transition-delay:calc(var(--i) * 55ms)}
+  .words-in .w > span{transform:none}
+  /* soft underline that draws under section titles */
+  h2.split{position:relative;padding-bottom:12px}
+  h2.split::after{content:"";position:absolute;bottom:0;right:0;width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--lime),var(--leaf));transform:scaleX(0);transform-origin:right;transition:transform .9s var(--ease) .35s}
+  .center h2.split::after{right:50%;margin-right:-32px;transform-origin:center}
+  h2.split.words-in::after{transform:scaleX(1)}
+  /* stagger children inside groups */
+  .stagger > *{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--d,0) * 110ms)}
+  .stagger.in > *{opacity:1;transform:none}
+
+  @media (max-width:980px){
+    section{padding:64px 0}
+    .nav-links{position:fixed;top:0;right:0;height:100vh;width:min(300px,80vw);flex-direction:column;background:var(--cream);padding:96px 32px;gap:20px;font-size:1.12rem;transform:translateX(100%);transition:transform .35s;box-shadow:-20px 0 60px -20px rgba(36,82,91,.4)}
+    .nav-links.open{transform:none}
+    .burger{display:block;z-index:2}
+    .nav .btn{display:none}
+    .hero{padding:120px 0 130px}
+    .hero .wrap,.about .wrap,.contact .wrap,.learn-grid{grid-template-columns:1fr}
+    .hero-visual{height:380px;max-width:420px;margin-inline:auto;width:100%}
+    .steps,.shop-grid{grid-template-columns:1fr}
+    .shop-grid{max-width:460px;margin-inline:auto}
+    .info-strip{grid-template-columns:1fr 1fr}
+    .info-strip div:nth-child(3){border:0}
+    .about .wrap{gap:32px}
+    .head{margin-bottom:32px}
+    .f-grid{grid-template-columns:1fr 1fr;gap:34px;padding:50px 0 34px}
+    .f-brand{grid-column:1/-1}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    .row2,.contact-info{grid-template-columns:1fr}
+    form{padding:26px 20px}
+    .panel{padding:30px 22px}
+    .hero-visual{height:320px}
+    .f-grid{grid-template-columns:1fr}
+    .f-bottom{justify-content:center;text-align:center;padding-bottom:90px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important}
+    .reveal,.stagger > *{opacity:1;transform:none}
+    .w > span{transform:none}
+    h2.split::after{transform:scaleX(1)}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.650-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.410-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 6.99 2.9 9.830 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 8h4a2 2 0 0 1 0 4H9v4h5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.910a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4V8Z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><path d="M12 18v4"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="הכוח לצמוח – לראש הדף">
+      <span class="logo-mark"><svg><use href="#i-sprout"/></svg></span>
+      <span>הכוח לצמוח<small>עדינה מסטבאום · טיפול רגשי הוליסטי</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">אודות</a>
+      <a href="#treatment">הטיפול</a>
+      <a href="#learn">סדנאות וקורסים</a>
+      <a href="#shop">החנות</a>
+      <a href="#contact">צרו קשר</a>
+    </nav>
+    <a class="btn btn-primary" href="#contact">לקביעת טיפול</a>
+    <button class="burger" id="burger" aria-label="פתיחת תפריט" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow reveal"><svg><use href="#i-leaf"/></svg>קליניקה לטיפול רגשי הוליסטי</span>
+      <h1 class="split"><span class="brand">הכוח לצמוח</span>לשחרר את מה שעוצר, ולצמוח מבפנים</h1>
+      <p class="lead reveal">טיפול רגשי ממוקד לנשים ונערות בשיטת הקינסיולוגיה: שחרור חסימות בתת המודע, חיבור בין גוף לנפש, ודרך מדויקת לשינוי אמיתי.</p>
+      <div class="hero-ctas reveal">
+        <a class="btn btn-primary" data-wa="שלום עדינה, אשמח לקבוע טיפול 🌿" href="#"><svg><use href="#i-wa"/></svg>לקביעת טיפול בוואטסאפ</a>
+        <a class="btn btn-ghost" href="#shop">לחנות הספרים והקלפים</a>
+      </div>
+      <div class="hero-meta reveal">
+        <div><svg><use href="#i-sprout"/></svg>18 שנות ניסיון</div>
+        <div><svg><use href="#i-pin"/></svg>קליניקה בשדרות</div>
+        <div><svg><use href="#i-video"/></svg>טיפולים גם בזום</div>
+      </div>
+    </div>
+    <div class="hero-visual reveal" aria-hidden="true">
+      <img class="hcard c1" src="images/card3.jpg" alt="">
+      <img class="book" src="images/book-tzmichat.jpg" alt="">
+      <img class="hcard c2" src="images/card1.jpg" alt="">
+    </div>
+  </div>
+  <svg class="clouds" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#ffffff" fill-opacity=".45" d="M0 90c80-45 170-55 250-18 60-55 170-62 240-9 70-45 170-45 230 0 70-55 190-55 260 0 60-36 150-45 220-4 90-45 170-36 240 13V150H0Z"/>
+    <path fill="#fbfdf6" d="M0 115c90-32 160-27 230 5 70-40 170-40 240 0 80-36 170-36 240 5 80-45 180-40 250 5 70-32 160-32 230 0 80-36 160-32 250 9V150H0Z"/>
+  </svg>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-card reveal">
+      <p class="quote">אני מאמינה בחיבור בין גוף לנפש, וביכולת של האדם לרפא את עצמו בעזרת ה'. כל אדם יכול ליצור שינוי ולחיות חיים טובים יותר.</p>
+      <p class="sig">עדינה מסטבאום<small>מטפלת רגשית הוליסטית, מייסדת שיטת "הכוח לצמוח"</small></p>
+    </div>
+    <div class="about-text">
+      <span class="eyebrow reveal"><svg><use href="#i-heart"/></svg>נעים להכיר</span>
+      <h2 class="split">הדרך שלי אל הצמיחה</h2>
+      <p class="reveal">אני מורה לחינוך מיוחד, ועם השנים התפתחתי לרפואה משלימה ולטיפול רגשי הוליסטי. ב־18 השנים האחרונות למדתי שיטות רבות לשחרור חסימות בתת המודע, ואני רואה את הקשר העמוק בין המצב הפיזי למצב הרגשי.</p>
+      <p class="reveal">היום אני מעבירה טיפולים אישיים לנערות ולנשים, מנחה הורים בגישת התקשורת המקרבת וההיקשרות, מעבירה סדנאות לקהל הרחב, ומכשירה נשים להיות מטפלות בשיטת "הכוח לצמוח".</p>
+      <div class="chips stagger">
+        <span class="chip" style="--d:0">B.A. חינוך מיוחד</span>
+        <span class="chip" style="--d:1">B.A. פסיכולוגיה</span>
+        <span class="chip" style="--d:2">B.A. לימודי משפחה</span>
+        <span class="chip" style="--d:3">יועצת משפחתית וזוגית</span>
+        <span class="chip" style="--d:4">קינסיולוגיה · EFT · סוג'וק · הרפואה החדשה</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TREATMENT -->
+<section class="treatment" id="treatment">
+  <div class="wrap">
+    <div class="center head">
+      <span class="eyebrow reveal"><svg><use href="#i-sprout"/></svg>הטיפול בקליניקה</span>
+      <h2 class="split">שחרור חסימות בתת המודע בשיטת הקינסיולוגיה</h2>
+      <p class="lead reveal">טיפול אישי לנשים ונערות, ממוקד בקושי שאת מביאה, לריפוי מהיר ומדויק בעזרת ה'.</p>
+    </div>
+    <div class="steps stagger">
+      <div class="step" style="--d:0"><div class="num">1</div><h3>מגדירות את הקושי</h3><p>רגש, דפוס חוזר, מצב גופני או מצב בחיים. כל הטיפול ממוקד בו.</p></div>
+      <div class="step" style="--d:1"><div class="num">2</div><h3>מתחברות לתת המודע</h3><p>בעזרת בדיקת שריר דרך היד אנחנו מתחברות לתת המודע ושואלות שאלות ספציפיות.</p></div>
+      <div class="step" style="--d:2"><div class="num">3</div><h3>משחררות ומשתנות</h3><p>מאתרות את החסימה ומשחררות אותה, כדי לפנות מקום לצמיחה ולשינוי.</p></div>
+    </div>
+    <div class="info-strip reveal">
+      <div><svg><use href="#i-clock"/></svg><b>50 דקות</b><span>משך מפגש</span></div>
+      <div><svg><use href="#i-coin"/></svg><b>320 ₪</b><span>לטיפול</span></div>
+      <div><svg><use href="#i-pin"/></svg><b>שדרות</b><span>רח' אהוד מנור 2</span></div>
+      <div><svg><use href="#i-video"/></svg><b>זום</b><span>טיפול מכל מקום</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKSHOPS + COURSES -->
+<section class="learn" id="learn">
+  <div class="wrap">
+    <div class="center head">
+      <span class="eyebrow reveal"><svg><use href="#i-grad"/></svg>ללמוד ולהעמיק</span>
+      <h2 class="split">סדנאות וקורסים</h2>
+    </div>
+    <div class="learn-grid stagger">
+      <div class="panel" style="--d:0">
+        <div class="ic"><svg><use href="#i-users"/></svg></div>
+        <h3>סדנאות העצמה וחוסן: ריפוי טבעי בעין יהודית</h3>
+        <p>סדנאות לקהל הרחב: כלים מעשיים לשיפור החיים באופן מיידי, המשלבים ידע ותיאוריה עם טיפים מעשיים. בקליניקה, או בהזמנה לקהילות, חדרי מורים, אולפנות ומדרשות.</p>
+        <div class="chips">
+          <span class="chip">תקשורת מקרבת</span><span class="chip">הרפואה החדשה</span><span class="chip">הגישה אל תת המודע</span><span class="chip">סוג'וק</span><span class="chip">EFT</span><span class="chip">חורף בריא</span><span class="chip">קיץ בריא</span><span class="chip">חשיבות השינה</span><span class="chip">הורות מצמיחה</span>
+        </div>
+        <a class="btn btn-primary" data-wa="שלום עדינה, אשמח לשמוע על הזמנת סדנה לקבוצה 🌿" href="#"><svg><use href="#i-wa"/></svg>להזמנת סדנה</a>
+      </div>
+      <div class="panel" style="--d:1">
+        <div class="ic"><svg><use href="#i-play"/></svg></div>
+        <h3>קורסים והכשרות</h3>
+        <ul class="clist">
+          <li><i><svg><use href="#i-play"/></svg></i><div><b>הגישה אל תת המודע</b><span>קורס מוקלט, לצפייה בכל זמן</span></div></li>
+          <li><i><svg><use href="#i-users"/></svg></i><div><b>הורות מצמיחה <span class="soon">בקרוב</span></b><span>קורס מוקלט להורים</span></div></li>
+          <li><i><svg><use href="#i-grad"/></svg></i><div><b>הכשרת מטפלות</b><span>קורס שנתי בשיטת הקינסיולוגיה בגישת "הכוח לצמוח"</span></div></li>
+          <li><i><svg><use href="#i-mic"/></svg></i><div><b>הפודקאסט "הורות מצמיחה"</b><span>שיחות וכלים להורות מקרבת</span></div></li>
+        </ul>
+        <a class="btn btn-primary" data-wa="שלום עדינה, אשמח לשמוע פרטים על הקורסים וההכשרה 🎓" href="#"><svg><use href="#i-wa"/></svg>לפרטים על הקורסים</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="center head">
+      <span class="eyebrow reveal"><svg><use href="#i-bag"/></svg>החנות</span>
+      <h2 class="split">ספרים וקלפים לרכישה</h2>
+      <p class="lead reveal">כלים לצמיחה שאפשר לקחת הביתה: לעבודה עצמית, למטפלים, לאנשי חינוך ולמשפחה.</p>
+    </div>
+    <div class="shop-grid stagger">
+      <article class="product" style="--d:0">
+        <div class="thumb"><span class="tag">ספר הדגל</span><img class="cover" src="images/book-tzmichat.jpg" alt="כריכת הספר צמיחת הנפש בכוח המוח"></div>
+        <div class="body">
+          <span class="kind">ספר</span>
+          <h3>צמיחת הנפש בכוח המוח</h3>
+          <p>אופי הטיפול בקינסיולוגיה, ידע מעניין על הבנה עצמית ושחרור מדפוסים מגבילים, וסיפורי מקרה מרתקים שממחישים איך עורכים שינוי.</p>
+          <a class="btn btn-primary" data-wa="שלום עדינה, אשמח לרכוש את הספר 'צמיחת הנפש בכוח המוח' 📖" href="#"><svg><use href="#i-bag"/></svg>לרכישת הספר</a>
+        </div>
+      </article>
+      <article class="product" style="--d:1">
+        <div class="thumb">
+          <span class="tag">ערכה טיפולית</span>
+          <div class="fan" id="fan">
+            <img src="images/card1.jpg" alt=""><img src="images/card2.jpg" alt=""><img src="images/card4.jpg" alt=""><img src="images/card6.jpg" alt=""><img src="images/card7.jpg" alt="">
+          </div>
+        </div>
+        <div class="body">
+          <span class="kind">ערכת קלפים</span>
+          <h3>אמת מארץ תצמח</h3>
+          <p>קלפי ערכים עם תמונות מעולם הבריאה. למטפלים, לאנשי חינוך ולמשפחה: לברר את הערכים החשובים ולהתחבר לעצמנו.</p>
+          <a class="btn btn-primary" data-wa="שלום עדינה, אשמח לרכוש את ערכת הקלפים 'אמת מארץ תצמח' 🌱" href="#"><svg><use href="#i-bag"/></svg>לרכישת הערכה</a>
+        </div>
+      </article>
+      <article class="product" style="--d:2">
+        <div class="thumb"><span class="tag">גילאי 3–8</span><img class="cover" src="images/book-nikudi.jpg" alt="כריכת הספר משפחת ניקודי"></div>
+        <div class="body">
+          <span class="kind">ספר ילדים</span>
+          <h3>משפחת ניקודי</h3>
+          <p>היכרות עם האותיות והניקוד לילדים בגילאי 3–8. דרך חווייתית ומהנה לרכוש את הקריאה.</p>
+          <a class="btn btn-primary" data-wa="שלום עדינה, אשמח לרכוש את הספר 'משפחת ניקודי' 📚" href="#"><svg><use href="#i-bag"/></svg>לרכישת הספר</a>
+        </div>
+      </article>
+    </div>
+    <p class="shop-note reveal">הרכישה מתבצעת מול עדינה בוואטסאפ. אפשר לאסוף מהקליניקה בשדרות או לתאם משלוח.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow reveal"><svg><use href="#i-heart"/></svg>הצעד הראשון</span>
+      <h2 class="split">בואו נצמח יחד</h2>
+      <p class="lead reveal">לקביעת טיפול, הזמנת סדנה או רכישה: כתבו לי בוואטסאפ, או השאירו פרטים ואחזור אליכם.</p>
+      <div class="contact-info stagger">
+        <a class="ci" style="--d:0" data-wa="שלום עדינה 🌿" href="#"><span class="ic"><svg><use href="#i-wa"/></svg></span><div><b>וואטסאפ</b><span>052-7905906</span></div></a>
+        <a class="ci" style="--d:1" href="tel:0527905906"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><b>טלפון</b><span>052-7905906</span></div></a>
+        <a class="ci" style="--d:2" href="https://www.google.com/maps/search/?api=1&query=%D7%90%D7%94%D7%95%D7%93+%D7%9E%D7%A0%D7%95%D7%A8+2+%D7%A9%D7%93%D7%A8%D7%95%D7%AA" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><b>הקליניקה</b><span>אהוד מנור 2, שדרות</span></div></a>
+        <div class="ci" style="--d:3"><span class="ic"><svg><use href="#i-clock"/></svg></span><div><b>שעות פעילות</b><span>א'–ה' 15:00–20:00<br>ו' 9:00–12:00</span></div></div>
+      </div>
+    </div>
+    <form id="leadForm" class="reveal" novalidate>
+      <h3>השאירו פרטים</h3>
+      <p>ההודעה תישלח אליי בוואטסאפ, ואחזור אליכם בהקדם.</p>
+      <div class="row2">
+        <div class="field"><label for="fName">שם מלא</label><input id="fName" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="fPhone">טלפון</label><input id="fPhone" name="phone" type="tel" required autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="field">
+        <label for="fTopic">במה אפשר לעזור?</label>
+        <select id="fTopic" name="topic">
+          <option>קביעת טיפול בקליניקה</option>
+          <option>טיפול בזום</option>
+          <option>הזמנת סדנה לקבוצה</option>
+          <option>קורסים והכשרת מטפלות</option>
+          <option>רכישת הספר "צמיחת הנפש בכוח המוח"</option>
+          <option>רכישת ערכת הקלפים "אמת מארץ תצמח"</option>
+          <option>רכישת הספר "משפחת ניקודי"</option>
+          <option>אחר</option>
+        </select>
+      </div>
+      <div class="field"><label for="fMsg">הודעה (לא חובה)</label><textarea id="fMsg" name="msg" rows="3"></textarea></div>
+      <button class="btn btn-primary" type="submit"><svg><use href="#i-wa"/></svg>שליחה בוואטסאפ</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <a href="#top" class="logo"><span class="logo-mark"><svg><use href="#i-sprout"/></svg></span><span>הכוח לצמוח<small>עדינה מסטבאום · טיפול רגשי הוליסטי</small></span></a>
+        <p class="f-about">קליניקה לטיפול רגשי הוליסטי ושחרור חסימות בתת המודע בשיטת הקינסיולוגיה. טיפולים, סדנאות, קורסים והכשרות.</p>
+        <div class="f-social">
+          <a data-wa="שלום עדינה 🌿" href="#" aria-label="וואטסאפ"><svg><use href="#i-wa"/></svg></a>
+          <a href="tel:0527905906" aria-label="חיוג"><svg><use href="#i-phone"/></svg></a>
+          <a href="https://www.google.com/maps/search/?api=1&query=%D7%90%D7%94%D7%95%D7%93+%D7%9E%D7%A0%D7%95%D7%A8+2+%D7%A9%D7%93%D7%A8%D7%95%D7%AA" target="_blank" rel="noopener" aria-label="ניווט לקליניקה"><svg><use href="#i-pin"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>יצירת קשר</h4>
+        <ul class="f-list">
+          <li><svg><use href="#i-phone"/></svg><a href="tel:0527905906">052-7905906</a></li>
+          <li><svg><use href="#i-wa"/></svg><a data-wa="שלום עדינה 🌿" href="#">שליחת הודעה בוואטסאפ</a></li>
+          <li><svg><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&query=%D7%90%D7%94%D7%95%D7%93+%D7%9E%D7%A0%D7%95%D7%A8+2+%D7%A9%D7%93%D7%A8%D7%95%D7%AA" target="_blank" rel="noopener">רח' אהוד מנור 2, שדרות</a></li>
+          <li><svg><use href="#i-video"/></svg>טיפולים גם בזום</li>
+        </ul>
+      </div>
+      <div>
+        <h4>שעות פעילות</h4>
+        <div class="f-hours">
+          <b>א'–ה'</b><span>15:00–20:00</span>
+          <b>ו'</b><span>9:00–12:00</span>
+          <b>שבת</b><span>סגור</span>
+        </div>
+      </div>
+      <div>
+        <h4>ניווט מהיר</h4>
+        <ul class="f-list">
+          <li><a href="#about">אודות</a></li>
+          <li><a href="#treatment">הטיפול</a></li>
+          <li><a href="#learn">סדנאות וקורסים</a></li>
+          <li><a href="#shop">החנות</a></li>
+          <li><a href="#contact">צרו קשר</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="yr"></span> הכוח לצמוח · עדינה מסטבאום. כל הזכויות שמורות.</span>
+      <div class="credit">נבנה ועוצב ע״י <a href="https://wa.me/972556654987?text=%D7%94%D7%99%D7%99%20%D7%93%D7%91%D7%99%D7%A8%21%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%94%D7%9B%D7%95%D7%97%20%D7%9C%D7%A6%D7%9E%D7%95%D7%97%20%D7%95%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%92%D7%9D%20%D7%90%D7%AA%D7%A8%20%D7%9B%D7%96%D7%94%20%F0%9F%98%8A%20%D7%90%D7%A4%D7%A9%D7%A8%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%3F" target="_blank" rel="noopener" aria-label="דביר דהרי – רוצים אתר כזה? שלחו הודעה בוואטסאפ">דביר דהרי</a></div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa="שלום עדינה 🌿" href="#" aria-label="שליחת הודעה בוואטסאפ"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+  const WA = "972527905906";
+  const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  document.querySelectorAll("[data-wa]").forEach(a => {
+    a.href = waLink(a.dataset.wa); a.target = "_blank"; a.rel = "noopener";
+  });
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  // nav
+  const nav = document.getElementById("nav");
+  const onScroll = () => nav.classList.toggle("scrolled", scrollY > 30);
+  addEventListener("scroll", onScroll, {passive:true}); onScroll();
+  const burger = document.getElementById("burger"), links = document.getElementById("navLinks");
+  burger.addEventListener("click", () => burger.setAttribute("aria-expanded", links.classList.toggle("open")));
+  links.querySelectorAll("a").forEach(a => a.addEventListener("click", () => links.classList.remove("open")));
+
+  // split headings into masked words
+  document.querySelectorAll(".split").forEach(el => {
+    let n = 0;
+    const walk = node => [...node.childNodes].forEach(ch => {
+      if (ch.nodeType === 3 && ch.textContent.trim()) {
+        const frag = document.createDocumentFragment();
+        ch.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.append(" "); return; }
+          const w = document.createElement("span"); w.className = "w";
+          const inner = document.createElement("span"); inner.textContent = part; inner.style.setProperty("--i", n++);
+          w.append(inner); frag.append(w);
+        });
+        ch.replaceWith(frag);
+      } else if (ch.nodeType === 1) walk(ch);
+    });
+    walk(el);
+  });
+
+  // scroll-triggered animations
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add(e.target.classList.contains("split") ? "words-in" : "in");
+    io.unobserve(e.target);
+  }), {threshold:.15, rootMargin:"0px 0px -40px 0px"});
+  document.querySelectorAll(".reveal, .stagger, .split").forEach(el => io.observe(el));
+
+  // card fan (opens on hover only)
+  const fanImgs = [...document.querySelectorAll("#fan img")];
+  const layFan = s => fanImgs.forEach((img, i) => {
+    const k = i - (fanImgs.length - 1) / 2;
+    img.style.transform = `translateX(-50%) rotate(${k * 10 * s}deg) translateY(${Math.abs(k) * 5}px)`;
+  });
+  layFan(1);
+  const prod = document.getElementById("fan").closest(".product");
+  prod.addEventListener("mouseenter", () => layFan(1.4));
+  prod.addEventListener("mouseleave", () => layFan(1));
+
+  // lead form -> WhatsApp
+  document.getElementById("leadForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim();
+    [f.name, f.phone].forEach(el => el.style.borderColor = el.value.trim() ? "" : "#e07a5f");
+    if (!name || !phone) return;
+    const msg = `שלום עדינה 🌿\nשם: ${name}\nטלפון: ${phone}\nנושא: ${f.topic.value}` + (f.msg.value.trim() ? `\nהודעה: ${f.msg.value.trim()}` : "");
+    window.open(waLink(msg), "_blank", "noopener");
+  });
+</script>
+</body>
+</html>
