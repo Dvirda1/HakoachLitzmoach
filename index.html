@@ -214,8 +214,8 @@
     section{padding:64px 0}
     .nav .wrap{justify-content:flex-start;gap:12px}
     .burger{display:block;order:-1;margin-inline-start:-4px}
-    .nav-links{position:absolute;top:100%;right:0;width:min(260px,72vw);flex-direction:column;gap:2px;background:var(--cream);padding:10px 18px 16px;font-size:1.08rem;border-radius:0 0 0 22px;box-shadow:-12px 18px 40px -18px rgba(36,82,91,.45);transform:translateX(100%);visibility:hidden;transition:transform .35s var(--ease),visibility 0s linear .35s}
-    .nav-links.open{transform:none;visibility:visible;transition:transform .35s var(--ease)}
+    .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--cream);padding:4px 5vw 10px;font-size:1.08rem;border-radius:0 0 22px 22px;box-shadow:0 18px 30px -18px rgba(36,82,91,.45);opacity:0;transform:translateY(-10px);visibility:hidden;transition:opacity .3s,transform .35s var(--ease),visibility 0s linear .35s}
+    .nav-links.open{opacity:1;transform:none;visibility:visible;transition:opacity .3s,transform .35s var(--ease)}
     .nav-links a{padding:11px 4px;border-bottom:1px solid #e6efe9}
     .nav-links a:last-child{border-bottom:0}
     .nav-links a::after{display:none}
@@ -337,7 +337,7 @@
         <span class="chip" style="--d:1">B.A. פסיכולוגיה</span>
         <span class="chip" style="--d:2">B.A. לימודי משפחה</span>
         <span class="chip" style="--d:3">יועצת משפחתית וזוגית</span>
-        <span class="chip" style="--d:4">קינסיולוגיה · EFT · סוג'וק · הרפואה החדשה</span>
+        <span class="chip" style="--d:4">קינסיולוגיה · הרפואה החדשה · EFT · סוג'וק · פסיכוכירולוגיה · אירלן</span>
       </div>
     </div>
   </div>
@@ -349,7 +349,7 @@
     <div class="center head">
       <span class="eyebrow reveal"><svg><use href="#i-sprout"/></svg>הטיפול בקליניקה</span>
       <h2 class="split">שחרור חסימות בתת המודע בשיטת הקינסיולוגיה</h2>
-      <p class="lead reveal">טיפול אישי לנשים ונערות, ממוקד בקושי שאת מביאה, לריפוי מהיר ומדויק בעזרת ה'.</p>
+      <p class="lead reveal">טיפול אישי לנשים ונערות, ממוקד בקושי שאת מביאה. בשיטת הקינסיולוגיה ובשילוב שיטות נוספות, מתוך השתדלות להיות שליחה של רצון ה', לריפוי מהיר ומדויק בעזרת ה'.</p>
     </div>
     <div class="steps stagger">
       <div class="step" style="--d:0"><div class="num">1</div><h3>מגדירות את הקושי</h3><p>רגש, דפוס חוזר, מצב גופני או מצב בחיים. כל הטיפול ממוקד בו.</p></div>
@@ -376,7 +376,7 @@
       <div class="panel" style="--d:0">
         <div class="ic"><svg><use href="#i-users"/></svg></div>
         <h3>סדנאות העצמה וחוסן: ריפוי טבעי בעין יהודית</h3>
-        <p>סדנאות לקהל הרחב: כלים מעשיים לשיפור החיים באופן מיידי, המשלבים ידע ותיאוריה עם טיפים מעשיים. בקליניקה, או בהזמנה לקהילות, חדרי מורים, אולפנות ומדרשות.</p>
+        <p>סדנאות לקהל הרחב: כלים מעשיים מעולם הרפואה האלטרנטיבית לשיפור החיים באופן מיידי, והדרך שבה אדם יכול לרפא את עצמו. בכל סדנה משולבים ידע ותיאוריה עם טיפים מעשיים. בקליניקה, או בהזמנה לקהילות, חדרי מורים, אולפנות ומדרשות.</p>
         <div class="chips">
           <span class="chip">תקשורת מקרבת</span><span class="chip">הרפואה החדשה</span><span class="chip">הגישה אל תת המודע</span><span class="chip">סוג'וק</span><span class="chip">EFT</span><span class="chip">חורף בריא</span><span class="chip">קיץ בריא</span><span class="chip">חשיבות השינה</span><span class="chip">הורות מצמיחה</span>
         </div>
