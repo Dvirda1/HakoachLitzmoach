@@ -164,6 +164,8 @@
   .field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:1rem;padding:12px 14px;border-radius:13px;border:1.5px solid #d5e6e2;background:var(--cream);color:var(--ink);transition:border .2s,box-shadow .2s}
   .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(79,179,179,.18)}
   .req{color:#d64545;font-weight:800}
+  .field select:invalid{color:#8aa3a7}
+  .field select option{color:var(--ink)}
   .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   form .btn{width:100%;justify-content:center;margin-top:4px}
 
@@ -461,7 +463,8 @@
       </div>
       <div class="field">
         <label for="fTopic">במה אפשר לעזור? <span class="req" aria-hidden="true">*</span></label>
-        <select id="fTopic" name="topic">
+        <select id="fTopic" name="topic" required>
+          <option value="" disabled selected>בחרו נושא</option>
           <option>קביעת טיפול בקליניקה</option>
           <option>טיפול בזום</option>
           <option>הזמנת סדנה לקבוצה</option>
@@ -582,9 +585,9 @@
   // lead form -> WhatsApp
   document.getElementById("leadForm").addEventListener("submit", e => {
     e.preventDefault();
-    const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim();
-    [f.name, f.phone].forEach(el => el.style.borderColor = el.value.trim() ? "" : "#e07a5f");
-    if (!name || !phone) return;
+    const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim(), topic = f.topic.value;
+    [f.name, f.phone, f.topic].forEach(el => el.style.borderColor = el.value.trim() ? "" : "#e07a5f");
+    if (!name || !phone || !topic) return;
     const msg = `שלום עדינה 🌿\nשם: ${name}\nטלפון: ${phone}\nנושא: ${f.topic.value}` + (f.msg.value.trim() ? `\nהודעה: ${f.msg.value.trim()}` : "");
     window.open(waLink(msg), "_blank", "noopener");
   });
