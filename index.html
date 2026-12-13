@@ -164,6 +164,9 @@
   .field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:1rem;padding:12px 14px;border-radius:13px;border:1.5px solid #d5e6e2;background:var(--cream);color:var(--ink);transition:border .2s,box-shadow .2s}
   .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(79,179,179,.18)}
   .req{color:#d64545;font-weight:800}
+  .err{display:block;color:#d64545;font-size:.85rem;font-weight:500;margin-top:5px;min-height:0}
+  .field input[dir="ltr"]{text-align:right}
+  .field input::placeholder{color:#a9bcbf}
   .field select:invalid{color:#8aa3a7}
   .field select option{color:var(--ink)}
   .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -459,7 +462,7 @@
       <p>ההודעה תישלח אליי בוואטסאפ, ואחזור אליכם בהקדם.</p>
       <div class="row2">
         <div class="field"><label for="fName">שם מלא <span class="req" aria-hidden="true">*</span></label><input id="fName" name="name" required autocomplete="name"></div>
-        <div class="field"><label for="fPhone">טלפון <span class="req" aria-hidden="true">*</span></label><input id="fPhone" name="phone" type="tel" required autocomplete="tel" inputmode="tel"></div>
+        <div class="field"><label for="fPhone">טלפון <span class="req" aria-hidden="true">*</span></label><input id="fPhone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="05X-XXXXXXX" dir="ltr" aria-describedby="phoneErr"><span class="err" id="phoneErr" role="alert"></span></div>
       </div>
       <div class="field">
         <label for="fTopic">במה אפשר לעזור? <span class="req" aria-hidden="true">*</span></label>
@@ -582,12 +585,32 @@
   prod.addEventListener("mouseenter", () => layFan(1.4));
   prod.addEventListener("mouseleave", () => layFan(1));
 
+  // Israeli phone check: mobile 05X (10 digits), 07X (10 digits) or landline 02/03/04/08/09 (9 digits)
+  const phoneErr = document.getElementById("phoneErr");
+  function validPhone(v){
+    let d = v.replace(/[\s\-().]/g, "");
+    if (/^\+?972/.test(d)) d = "0" + d.replace(/^\+?972/, "");
+    if (!/^\d+$/.test(d)) return false;
+    const ok = /^05\d{8}$/.test(d) || /^07\d{8}$/.test(d) || /^0[23489]\d{7}$/.test(d);
+    if (!ok) return false;
+    const rest = d.slice(d.length - 7);
+    if (/^(\d)\1+$/.test(rest)) return false;              // 0500000000, 0521111111
+    if ("01234567890".includes(rest) || "09876543210".includes(rest)) return false; // 0501234567
+    return true;
+  }
+  document.getElementById("fPhone").addEventListener("input", e => {
+    if (validPhone(e.target.value)) { e.target.style.borderColor = ""; phoneErr.textContent = ""; }
+  });
+
   // lead form -> WhatsApp
   document.getElementById("leadForm").addEventListener("submit", e => {
     e.preventDefault();
     const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim(), topic = f.topic.value;
-    [f.name, f.phone, f.topic].forEach(el => el.style.borderColor = el.value.trim() ? "" : "#e07a5f");
-    if (!name || !phone || !topic) return;
+    const phoneOk = validPhone(phone);
+    [f.name, f.topic].forEach(el => el.style.borderColor = el.value.trim() ? "" : "#e07a5f");
+    f.phone.style.borderColor = phoneOk ? "" : "#e07a5f";
+    phoneErr.textContent = phoneOk ? "" : (phone ? "נא להזין מספר טלפון תקין, למשל 05X-XXXXXXX" : "נא להזין מספר טלפון");
+    if (!name || !phoneOk || !topic) { (!name ? f.name : !phoneOk ? f.phone : f.topic).focus(); return; }
     const msg = `שלום עדינה 🌿\nשם: ${name}\nטלפון: ${phone}\nנושא: ${f.topic.value}` + (f.msg.value.trim() ? `\nהודעה: ${f.msg.value.trim()}` : "");
     window.open(waLink(msg), "_blank", "noopener");
   });
