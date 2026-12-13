@@ -517,6 +517,12 @@
 <a class="wa-float" data-wa="שלום עדינה, הגעתי דרך האתר ואשמח לשמוע פרטים על הטיפולים, הסדנאות או הספרים והקלפים 🌿" href="#" aria-label="שליחת הודעה בוואטסאפ"><svg><use href="#i-wa"/></svg></a>
 
 <script>
+  // always open at the top of the page (even if the shared link ends with #contact etc.)
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  const toTop = () => { document.documentElement.style.scrollBehavior = "auto"; scrollTo(0, 0); document.documentElement.style.scrollBehavior = ""; };
+  toTop(); addEventListener("load", toTop); addEventListener("pageshow", e => { if (e.persisted) toTop(); });
+
   const WA = "972527905906";
   const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
   document.querySelectorAll("[data-wa]").forEach(a => {
