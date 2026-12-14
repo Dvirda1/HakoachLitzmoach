@@ -540,7 +540,7 @@
           <option>אחר</option>
         </select>
       </div>
-      <div class="field"><label for="fMsg">הערה (לא חובה)</label><textarea id="fMsg" name="msg" rows="3"></textarea></div>
+      <div class="field"><label for="fMsg">מידע נוסף (לא חובה)</label><textarea id="fMsg" name="msg" rows="3"></textarea></div>
       <button class="btn btn-primary" type="submit"><svg><use href="#i-wa"/></svg>שליחה בוואטסאפ</button>
     </form>
   </div>
@@ -688,6 +688,9 @@
     if ("01234567890".includes(rest) || "09876543210".includes(rest)) return false; // 0501234567
     return true;
   }
+  ["fName","fTopic"].forEach(id => { const el = document.getElementById(id);
+    ["input","change"].forEach(ev => el.addEventListener(ev, () => { if (el.value.trim()) el.style.borderColor = ""; }));
+  });
   document.getElementById("fPhone").addEventListener("input", e => {
     if (validPhone(e.target.value)) { e.target.style.borderColor = ""; phoneErr.textContent = ""; }
   });
@@ -701,7 +704,7 @@
     f.phone.style.borderColor = phoneOk ? "" : "#e07a5f";
     phoneErr.textContent = phoneOk ? "" : "נא להזין מספר טלפון תקין";
     if (!name || !phoneOk || !topic) { (!name ? f.name : !phoneOk ? f.phone : f.topic).focus(); return; }
-    const msg = `שלום עדינה 🌿\nשם: ${name}\nטלפון: ${phone}\nנושא: ${f.topic.value}` + (f.msg.value.trim() ? `\nהערה: ${f.msg.value.trim()}` : "");
+    const msg = `שלום עדינה 🌿\nשם: ${name}\nטלפון: ${phone}\nנושא: ${f.topic.value}` + (f.msg.value.trim() ? `\nמידע נוסף: ${f.msg.value.trim()}` : "");
     window.open(waLink(msg), "_blank", "noopener");
   });
 </script>
