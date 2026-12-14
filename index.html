@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>הכוח לצמוח | עדינה מסטבאום – טיפול רגשי הוליסטי בשדרות</title>
-<meta name="description" content="הכוח לצמוח – קליניקה לטיפול רגשי הוליסטי ושחרור חסימות בתת המודע בשיטת הקינסיולוגיה. טיפולים לנשים ונערות בשדרות ובזום, סדנאות, קורסים, ספרים וערכת קלפים טיפוליים.">
+<meta name="description" content="הכוח לצמוח – קליניקה לטיפול רגשי הוליסטי והנחיית הורים. שחרור חסימות בתת המודע בשיטת הקינסיולוגיה. טיפולים לנשים ונערות בשדרות ובזום, סדנאות, קורסים, ספרים וערכת קלפים טיפוליים.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:title" content="הכוח לצמוח | עדינה מסטבאום – טיפול רגשי הוליסטי">
@@ -18,7 +18,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23cfe58a'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle'%3E%F0%9F%8C%B1%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Karantina:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Karantina:wght@700&family=Playpen+Sans+Hebrew:wght@300&display=swap" rel="stylesheet">
 <style>
   :root{
     --sky:#8fd3d1; --sky-soft:#d6f0ec; --aqua:#4fb3b3;
@@ -74,7 +74,9 @@
   .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 22%,rgba(255,255,255,.5),transparent 40%),radial-gradient(circle at 85% 70%,rgba(255,255,255,.3),transparent 45%)}
   .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}
   .hero h1{font-size:clamp(2.3rem,4.8vw,3.8rem);margin-bottom:20px;letter-spacing:-.01em}
-  .hero h1 .brand{display:block;font-family:"Karantina",sans-serif;font-weight:700;font-size:1.3em;color:var(--leaf-deep);line-height:.95;margin-bottom:4px}
+  .hero h1 .brand{display:block;font-family:"Playpen Sans Hebrew",sans-serif;font-weight:300;font-size:1.05em;color:#4c8a2a;line-height:1.35;margin-bottom:6px}
+  .hero h1 .brand .sp{position:relative;display:inline-block;width:0}
+  .hero h1 .brand .sp svg{position:absolute;width:.62em;height:.9em;left:-.5em;bottom:.42em;color:#6fae3f;overflow:visible}
   .hero .lead{color:#2f5d63;font-size:1.18rem;margin-bottom:30px}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
   .hero-meta{display:flex;flex-wrap:wrap;gap:24px;margin-top:34px;font-weight:500;color:#2f5d63}
@@ -118,6 +120,7 @@
   .panel > p{color:var(--ink-soft);margin-bottom:18px}
   .panel .chips{margin-bottom:26px}
   .panel .chip{background:var(--cream)}
+  .about .chip{background:#efe8fb;border-color:#ddd0f3}
   .panel .btn{margin-top:auto;align-self:flex-start}
   .clist{list-style:none;margin-bottom:26px}
   .clist li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid #e6efe9}
@@ -147,6 +150,25 @@
   .shop-note{text-align:center;margin-top:28px;color:var(--ink-soft);font-size:.95rem}
 
   /* CONTACT */
+
+  /* draw a card */
+  .draw-in{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center;max-width:920px;margin-inline:auto}
+  .draw-text .lead{margin-bottom:0}
+  .draw-text .btn svg{width:18px;height:18px}
+  .btn-soft{background:linear-gradient(135deg,#8fd3d1,#cfe58a);color:var(--ink);border:0;box-shadow:0 10px 22px -14px rgba(47,143,148,.55)}
+  .btn-soft:hover{background:linear-gradient(135deg,#82cccb,#c6df7c);transform:translateY(-2px)}
+  .draw-card{display:flex;flex-direction:column;align-items:center}
+  .draw-card .btn svg{width:18px;height:18px}
+  .draw-hint{display:block;margin:12px 0 14px;font-size:.92rem;color:var(--muted,#5b7a80)}
+  .flip{display:block;width:min(270px,68vw);aspect-ratio:2/3;perspective:1400px;background:none;border:0;padding:0;cursor:pointer;font:inherit}
+  .flip-in{display:block;position:relative;width:100%;height:100%;transition:transform .75s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+  .flip.on .flip-in{transform:rotateY(180deg)}
+  .face{display:block;position:absolute;inset:0;border-radius:18px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 22px 44px -20px rgba(36,82,91,.55);background:#f6ecdc}
+  .face img{width:100%;height:100%;object-fit:cover;display:block}
+  .face.back{transform:rotateY(180deg)}
+  .flip:focus-visible{outline:3px solid var(--leaf);outline-offset:6px;border-radius:20px}
+  @media (max-width:760px){.draw-in{grid-template-columns:1fr;gap:28px;text-align:center}.draw-text .lead{margin-inline:auto}.flip{margin-inline:auto}.draw h2.split::after{right:50%;margin-right:-32px}}
+  .draw{background:linear-gradient(180deg,var(--sky-soft) 0%,var(--cream) 100%)}
   .contact{background:linear-gradient(180deg,var(--cream),var(--sky-soft))}
   .contact .wrap{max-width:640px}
   .contact .head{margin-bottom:30px}
@@ -264,6 +286,7 @@
   <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
   <symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.650-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.410-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 6.99 2.9 9.830 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2-2.6 0-4.3 1.6-4.3 4.4v2.1H7.5V12h2.7v10h3.8V12h2.8l.4-3.5H14Z"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
   <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
@@ -288,6 +311,7 @@
       <a href="#treatment">הטיפול</a>
       <a href="#learn">סדנאות וקורסים</a>
       <a href="#shop">החנות</a>
+      <a href="#draw">שלפו קלף</a>
       <a href="#contact">צרו קשר</a>
     </nav>
     <a class="btn btn-primary" href="#contact">לקביעת טיפול</a>
@@ -301,8 +325,8 @@
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <span class="eyebrow reveal"><svg><use href="#i-leaf"/></svg>קליניקה לטיפול רגשי הוליסטי</span>
-      <h1><span class="brand">הכוח לצמוח</span>לשחרר את מה שעוצר, ולצמוח מבפנים</h1>
+      <span class="eyebrow reveal"><svg><use href="#i-leaf"/></svg>קליניקה לטיפול רגשי הוליסטי ומנחת הורים</span>
+      <h1><span class="brand">הכוח לצמוח<span class="sp" aria-hidden="true"><svg viewBox="0 0 40 50"><path d="M20 50 C20 38 18 28 22 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><g transform="translate(22 18) rotate(-35)"><path d="M0 0c7-8 18-8 23 0-6 8-17 8-23 0z" fill="currentColor"/></g><g transform="translate(21 24) rotate(200)"><path d="M0 0c6-7 15-7 19 0-5 7-14 7-19 0z" fill="currentColor" opacity=".75"/></g></svg></span></span>לשחרר את מה שעוצר, ולצמוח מבפנים</h1>
       <p class="lead reveal">טיפול רגשי ממוקד לנשים ונערות בשיטת הקינסיולוגיה: שחרור חסימות בתת המודע, חיבור בין גוף לנפש, ודרך מדויקת לשינוי אמיתי.</p>
       <div class="hero-ctas reveal">
         <a class="btn btn-primary" data-wa="שלום עדינה, אשמח לקבוע טיפול 🌿" href="#"><svg><use href="#i-wa"/></svg>לקביעת טיפול</a>
@@ -339,11 +363,11 @@
       <p class="reveal">אני מורה לחינוך מיוחד, ועם השנים התפתחתי לרפואה משלימה ולטיפול רגשי הוליסטי. ב־18 השנים האחרונות למדתי שיטות רבות לשחרור חסימות בתת המודע, ואני רואה את הקשר העמוק בין המצב הפיזי למצב הרגשי.</p>
       <p class="reveal">היום אני מעבירה טיפולים אישיים לנערות ולנשים, מנחה הורים בגישת התקשורת המקרבת וההיקשרות, מעבירה סדנאות לקהל הרחב, ומכשירה נשים להיות מטפלות בשיטת "הכוח לצמוח".</p>
       <div class="chips stagger">
-        <span class="chip" style="--d:0">B.A. חינוך מיוחד</span>
-        <span class="chip" style="--d:1">B.A. פסיכולוגיה</span>
-        <span class="chip" style="--d:2">B.A. לימודי משפחה</span>
+        <span class="chip" style="--d:0"><bdi dir="ltr">B.Ed.</bdi> חינוך מיוחד</span>
+        <span class="chip" style="--d:1"><bdi dir="ltr">B.A.</bdi> פסיכולוגיה</span>
+        <span class="chip" style="--d:2"><bdi dir="ltr">M.A.</bdi> לימודי משפחה</span>
         <span class="chip" style="--d:3">יועצת משפחתית וזוגית</span>
-        <span class="chip" style="--d:4">קינסיולוגיה · הרפואה החדשה · EFT · סוג'וק · פסיכוכירולוגיה · אירלן</span>
+        <span class="chip" style="--d:4">קינסיולוגיה · הרפואה החדשה · EFT · סוג'וק · פסיכוכירולוגיה · אירלן · EMBBR</span>
       </div>
     </div>
   </div>
@@ -449,6 +473,27 @@
   </div>
 </section>
 
+<!-- DRAW A CARD -->
+<section class="draw" id="draw">
+  <div class="wrap draw-in">
+    <div class="draw-text">
+      <span class="eyebrow reveal"><svg><use href="#i-leaf"/></svg>מתוך הערכה "אמת מארץ תצמח"</span>
+      <h2 class="split">שלפו קלף לעצמכם</h2>
+      <p class="lead reveal">לחצו על הקלף כדי להפוך אותו ולגלות איזה ערך מחכה לכם היום.</p>
+    </div>
+    <div class="reveal draw-card">
+      <button class="flip" id="flip" type="button" aria-label="הפיכת הקלף">
+        <span class="flip-in">
+          <span class="face front"><img id="cardF" alt="" width="420" height="628"></span>
+          <span class="face back"><img id="cardB" alt="" width="480" height="718"></span>
+        </span>
+      </button>
+      <span class="draw-hint center">לחצו על הקלף להפוך אותו</span>
+      <button class="btn btn-soft" id="nextCard" type="button"><svg><use href="#i-leaf"/></svg>להחלפת קלף</button>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap">
@@ -493,6 +538,7 @@
         <div class="f-social">
           <a data-wa="שלום עדינה, הגעתי דרך האתר ואשמח לשמוע פרטים על הטיפולים, הסדנאות או הספרים והקלפים 🌿" href="#" aria-label="וואטסאפ"><svg><use href="#i-wa"/></svg></a>
           <a href="tel:0527905906" aria-label="חיוג"><svg><use href="#i-phone"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=100035271884600" target="_blank" rel="noopener" aria-label="פייסבוק"><svg><use href="#i-fb"/></svg></a>
           <a href="https://www.google.com/maps/search/?api=1&query=%D7%90%D7%94%D7%95%D7%93+%D7%9E%D7%A0%D7%95%D7%A8+2+%D7%A9%D7%93%D7%A8%D7%95%D7%AA" target="_blank" rel="noopener" aria-label="ניווט לקליניקה"><svg><use href="#i-pin"/></svg></a>
         </div>
       </div>
@@ -502,6 +548,7 @@
           <li><svg><use href="#i-phone"/></svg><a href="tel:0527905906">052-7905906</a></li>
           <li><svg><use href="#i-wa"/></svg><a data-wa="שלום עדינה, הגעתי דרך האתר ואשמח לשמוע פרטים על הטיפולים, הסדנאות או הספרים והקלפים 🌿" href="#">שליחת הודעה בוואטסאפ</a></li>
           <li><svg><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&query=%D7%90%D7%94%D7%95%D7%93+%D7%9E%D7%A0%D7%95%D7%A8+2+%D7%A9%D7%93%D7%A8%D7%95%D7%AA" target="_blank" rel="noopener">רח' אהוד מנור 2, שדרות</a></li>
+          <li><svg><use href="#i-fb"/></svg><a href="https://www.facebook.com/profile.php?id=100035271884600" target="_blank" rel="noopener">עדינה בפייסבוק</a></li>
           <li><svg><use href="#i-video"/></svg>טיפולים גם בזום</li>
         </ul>
       </div>
@@ -529,6 +576,32 @@
   if (location.hash) history.replaceState(null, "", location.pathname + location.search);
   const toTop = () => { document.documentElement.style.scrollBehavior = "auto"; scrollTo(0, 0); document.documentElement.style.scrollBehavior = ""; };
   toTop(); addEventListener("load", toTop); addEventListener("pageshow", e => { if (e.persisted) toTop(); });
+
+
+  // draw a card: photo on the front, the value word on the back
+  (() => {
+    const words = ["אומץ","אושר","אדיבות","אחריות","איזון","איכות הסביבה","איפוק","אכפתיות","אמון","אמונה","אמינות","אמפתיה","אנרגטיות","אסרטיביות","אצילות","בגרות","בטחון","בקרה עצמית","בריאות","דיוק","הבעת רגשות","הגינות","החלטיות","הישגיות","הכרת תודה","הפקת לקחים","הקשבה","התבוננות","התחשבות","התלהבות","התמדה","זהירות","חדשנות","חיוניות","ידידות","קשר","רצינות","שלווה","תמיכה","תקווה","אהבה","אופטימיות","חמלה","חכמה","יושרה","יעילות","יציבות","כנות","מושלמות","מנהיגות","נוחות","משפחתיות","ספונטניות","סדר ונקיון","עומק","קבלת האחר","רוחניות","קיימות","שקיפות","תעוזה"];
+    const flip = document.getElementById("flip"), F = document.getElementById("cardF"), B = document.getElementById("cardB");
+    if (!flip) return;
+    const src = (i, side) => `images/cards/${String(i + 1).padStart(2, "0")}${side}.jpg`;
+    let deck = [], cur = -1;
+    const draw = () => { if (!deck.length) deck = words.map((_, i) => i).filter(i => i !== cur).sort(() => Math.random() - .5); return deck.pop(); };
+    const preload = i => { [src(i, "f"), src(i, "b")].forEach(u => { const im = new Image(); im.src = u; }); };
+    let next = draw();
+    function show() {
+      cur = next; F.src = src(cur, "f"); B.src = src(cur, "b"); B.alt = "קלף הערך: " + words[cur];
+      next = draw(); preload(next);
+    }
+    show();
+    flip.addEventListener("click", () => {
+      const on = flip.classList.toggle("on");
+      flip.setAttribute("aria-label", on ? "הקלף הפוך: " + words[cur] + ". לחצו להפוך בחזרה" : "הפיכת הקלף");
+    });
+    document.getElementById("nextCard").addEventListener("click", () => {
+      if (flip.classList.contains("on")) { flip.classList.remove("on"); flip.setAttribute("aria-label", "הפיכת הקלף"); setTimeout(show, 420); }
+      else show();
+    });
+  })();
 
   const WA = "972527905906";
   const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
