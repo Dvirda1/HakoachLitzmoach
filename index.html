@@ -131,7 +131,8 @@
   .clist i svg{width:18px;height:18px}
   .clist b{display:block}
   .clist span{color:var(--ink-soft);font-size:.94rem}
-  .soon{display:inline-block;background:var(--lime);color:var(--leaf-deep);font-size:.74rem;font-weight:800;padding:1px 10px;border-radius:999px;margin-inline-start:6px;vertical-align:middle}
+  .clist .soon{color:var(--ink)}
+  .soon{display:inline-block;background:var(--lime);color:var(--ink);font-size:.74rem;font-weight:800;padding:1px 10px;border-radius:999px;margin-inline-start:6px;vertical-align:middle}
 
   /* SHOP */
   .shop{background:linear-gradient(180deg,var(--lime-soft) 0%,var(--cream) 100%)}
@@ -141,10 +142,10 @@
   .product .thumb{height:280px;display:grid;place-items:center;background:linear-gradient(160deg,var(--sky-soft),var(--lime-soft));position:relative;overflow:hidden}
   .product .thumb img.cover{height:236px;width:auto;max-width:none;border-radius:5px;box-shadow:0 18px 36px -14px rgba(59,45,92,.55);transition:transform .5s var(--ease)}
   .product:hover .thumb img.cover{transform:scale(1.04)}
-  .tag{position:absolute;top:16px;right:16px;background:var(--leaf);color:#fff;font-size:.78rem;font-weight:800;padding:4px 12px;border-radius:999px;z-index:2}
+  .tag{position:absolute;top:16px;right:16px;background:var(--leaf-deep);color:#fff;font-size:.78rem;font-weight:800;padding:4px 12px;border-radius:999px;z-index:2}
   .tag.alt{background:#fff;color:var(--ink);right:auto;left:16px}
   .product .body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
-  .product .kind{font-size:.85rem;font-weight:700;color:var(--aqua);margin-bottom:4px}
+  .product .kind{font-size:.85rem;font-weight:700;color:var(--leaf-deep);margin-bottom:4px}
   .product p{color:var(--ink-soft);font-size:.96rem;flex:1;margin-bottom:20px}
   .product .btn{width:100%;justify-content:center}
   .fan{position:relative;width:100%;height:100%}
@@ -187,7 +188,7 @@
   .field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:5px}
   .field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:1rem;padding:12px 14px;border-radius:13px;border:1.5px solid #e1d8ef;background:var(--cream);color:var(--ink);transition:border .2s,box-shadow .2s}
   .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(143,115,201,.18)}
-  .req{color:#d64545;font-weight:800}
+  .req{color:#c53030;font-weight:800}
   .err{display:block;color:#d64545;font-size:.85rem;font-weight:500;margin-top:5px;min-height:0}
   .field input[dir="ltr"]{text-align:right}
   .field input::placeholder{color:#b9adc9}
@@ -216,6 +217,13 @@
   .f-hours{display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
   .f-hours b{color:#fff;font-weight:500}
   .f-bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px 0 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:.86rem;color:rgba(255,255,255,.55)}
+  .skip{position:absolute;top:-80px;right:12px;z-index:200;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}
+  .skip:focus{top:12px}
+  main:focus{outline:none}
+  .form-note{margin:12px 0 0;font-size:.84rem;color:var(--ink-soft);text-align:center}
+  .form-note a{color:var(--leaf-deep)}
+  .f-legal a{color:rgba(255,255,255,.75);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
+  .f-legal a:hover,.f-legal a:focus-visible{color:#fff}
   .credit{font-size:.8rem;letter-spacing:.02em;color:rgba(255,255,255,.6)}
   .credit a{color:var(--lime);text-decoration:none;border-bottom:1px solid rgba(221,208,243,.4);padding-bottom:1px;transition:border-color .2s,color .2s}
   .credit a:hover,.credit a:focus-visible{color:#fff;border-color:var(--lime)}
@@ -298,6 +306,7 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#main">דלגו לתוכן</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
@@ -339,6 +348,7 @@
 </header>
 
 <!-- HERO -->
+<main id="main" tabindex="-1">
 <section class="hero" id="top">
   <div class="wrap">
     <div>
@@ -542,9 +552,12 @@
       </div>
       <div class="field"><label for="fMsg">מידע נוסף (לא חובה)</label><textarea id="fMsg" name="msg" rows="3"></textarea></div>
       <button class="btn btn-primary" type="submit"><svg><use href="#i-wa"/></svg>שליחה בוואטסאפ</button>
+      <p class="form-note">הפרטים נשלחים לעדינה בהודעת וואטסאפ ומשמשים רק כדי לחזור אליכם. <a href="privacy.html">מדיניות פרטיות</a></p>
     </form>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="wrap">
@@ -579,7 +592,7 @@
       </div>
     </div>
     <div class="f-bottom">
-      <span>© <span id="yr"></span> הכוח לצמוח · עדינה מסטבאום. כל הזכויות שמורות.</span>
+      <span>© <span id="yr"></span> הכוח לצמוח · עדינה מסטבאום. כל הזכויות שמורות. <span class="f-legal"><a href="accessibility.html">הצהרת נגישות</a> · <a href="privacy.html">מדיניות פרטיות</a></span></span>
       <div class="credit">נבנה ועוצב ע״י <a href="https://wa.me/972556654987?text=%D7%94%D7%99%D7%99%20%D7%93%D7%91%D7%99%D7%A8%21%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%94%D7%9B%D7%95%D7%97%20%D7%9C%D7%A6%D7%9E%D7%95%D7%97%20%D7%95%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%92%D7%9D%20%D7%90%D7%AA%D7%A8%20%D7%9B%D7%96%D7%94%20%F0%9F%98%8A%20%D7%90%D7%A4%D7%A9%D7%A8%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%3F" target="_blank" rel="noopener" aria-label="דביר דהרי – רוצים אתר כזה? שלחו הודעה בוואטסאפ">דביר דהרי</a></div>
     </div>
   </div>
