@@ -18,13 +18,14 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23ddd0f3'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle'%3E%F0%9F%8C%B1%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Karantina:wght@700&family=Playpen+Sans+Hebrew:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Karantina:wght@700&family=Playpen+Sans+Hebrew:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --sky:#c9b8ec; --sky-soft:#ece5f8; --aqua:#8f73c9;
     --lime:#ddd0f3; --lime-soft:#f5f0fc;
     --leaf:#8a6cc4; --leaf-deep:#6a4fa3;
-    --ink:#3b2d5c; --ink-soft:#6a5c86;
+    --ink:#2d6236; --ink-soft:#4a6e4f; --head:#3f8a3a; --plum:#3b2d5c;
+    --word:#3d7a2a;
     --cream:#fdfbff;
     --shadow:0 18px 50px -22px rgba(59,45,92,.38);
     --ease:cubic-bezier(.22,1,.36,1);
@@ -37,9 +38,9 @@
   .wrap{width:min(1120px,92vw);margin-inline:auto}
   section{padding:84px 0;position:relative}
   .eyebrow.eb-center{display:flex;width:fit-content;margin-inline:auto}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.88rem;color:var(--leaf-deep);background:var(--lime-soft);padding:5px 15px;border-radius:999px;margin-bottom:14px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.88rem;color:var(--word);background:var(--lime-soft);padding:5px 15px;border-radius:999px;margin-bottom:14px}
   .eyebrow svg{width:15px;height:15px}
-  h1,h2,h3{line-height:1.25;color:var(--ink);font-weight:800}
+  h1,h2,h3{line-height:1.25;color:var(--head);font-weight:800}
   h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:14px;text-align:center}
   h3{font-size:1.25rem;margin-bottom:8px}
   .lead{font-size:1.1rem;color:var(--ink-soft);max-width:640px}
@@ -60,7 +61,7 @@
   .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
   .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem}
   .logo-mark{width:42px;height:42px;border-radius:50%;background:linear-gradient(160deg,var(--sky),var(--lime));display:grid;place-items:center;box-shadow:inset 0 0 0 3px rgba(255,255,255,.6)}
-  .logo-mark svg{width:24px;height:24px;color:var(--leaf-deep)}
+  .logo-mark svg{width:24px;height:24px;color:var(--word)}
   .logo small{display:block;font-size:.7rem;font-weight:500;color:var(--ink-soft);margin-top:-2px}
   .nav-links{display:flex;gap:26px;font-weight:500;font-size:.97rem}
   .nav-links a{position:relative;padding:4px 0}
@@ -76,26 +77,28 @@
   .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}
   .hero .eyebrow{position:relative;top:-16px}
   .hero h1{font-size:clamp(2.3rem,4.8vw,3.8rem);margin-bottom:20px;letter-spacing:-.01em;text-align:center}
-  .hero h1 .brand{display:block;font-family:"Playpen Sans Hebrew",sans-serif;font-weight:400;font-size:1.28em;color:#6a4fa3;line-height:1.3;margin-bottom:8px}
+  .hero h1 .brand{display:block;font-family:"Playpen Sans Hebrew",sans-serif;font-weight:600;font-size:1.45em;color:#6a4fa3;line-height:1.3;margin-bottom:8px}
   .hero h1 .brand .sp{position:relative;display:inline-block;width:0}
   .hero h1 .brand .sp svg{position:absolute;width:.62em;height:.9em;left:-.5em;bottom:.42em;color:#8a6cc4;overflow:visible}
-  .hero .lead{color:#4a3a6e;font-size:1.18rem;margin-bottom:30px}
+  .hero .lead{color:var(--ink-soft);font-size:1.18rem;margin-bottom:30px}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
-  .hero-meta{display:flex;flex-wrap:wrap;gap:24px;margin-top:34px;font-weight:500;color:#4a3a6e}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:24px;margin-top:34px;font-weight:500;color:var(--ink-soft)}
   .hero-meta div{display:flex;align-items:center;gap:8px}
-  .hero-meta svg{width:21px;height:21px;color:var(--leaf-deep)}
+  .hero-meta svg{width:21px;height:21px;color:var(--word)}
   .hero-visual{position:relative;height:480px}
-  .hero-visual .book{position:absolute;width:60%;top:4%;right:8%;border-radius:6px 14px 14px 6px;box-shadow:-18px 30px 60px -18px rgba(59,45,92,.55);transform:rotate(-4deg);z-index:3}
-  .hero-visual .hcard{position:absolute;width:28%;border-radius:14px;box-shadow:var(--shadow);border:4px solid #fff}
-  .hero-visual .c1{left:4%;top:2%;transform:rotate(-11deg);z-index:2}
-  .hero-visual .c2{left:15%;bottom:0;transform:rotate(7deg);z-index:4}
+  .portrait{position:absolute;inset:0;margin:0 auto;height:100%;aspect-ratio:4/5;max-width:100%;border-radius:999px 999px 28px 28px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px -24px rgba(59,45,92,.55),0 0 0 12px rgba(255,255,255,.35)}
+  .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
   .clouds{position:absolute;bottom:-2px;left:0;width:100%;height:150px;z-index:1;pointer-events:none}
 
   /* ABOUT */
+  .about{position:relative;isolation:isolate;overflow:hidden}
+  .about::before{content:"";position:absolute;inset:-30px;z-index:-2;background:url(images/adina-garden.jpg) center 30%/cover no-repeat;filter:blur(3px) saturate(1.05)}
+  .about::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(253,251,255,.84),rgba(253,251,255,.66) 45%,rgba(253,251,255,.86))}
+  .about-text h2,.about-text p{text-shadow:0 0 10px rgba(253,251,255,.95),0 0 3px rgba(253,251,255,.9)}
   .about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
   .about-card{background:linear-gradient(160deg,var(--sky-soft),var(--lime-soft));border-radius:30px;padding:40px 36px;box-shadow:var(--shadow)}
   .about-card .quote{font-size:1.35rem;font-weight:500;line-height:1.6}
-  .about-card .quote::before{content:"”";display:block;font-size:4.5rem;line-height:.6;color:var(--leaf);font-family:Georgia,serif;margin-bottom:12px}
+  .about-card .quote::before{content:"”";display:block;font-size:4.5rem;line-height:.6;color:var(--word);font-family:Georgia,serif;margin-bottom:12px}
   .about-card .sig{margin-top:20px;font-weight:800;font-size:1.1rem}
   .about-card .sig small{display:block;font-weight:400;color:var(--ink-soft);font-size:.93rem}
   .about-text p{margin-bottom:14px;color:var(--ink-soft)}
@@ -107,7 +110,7 @@
   .step{background:#fff;border-radius:22px;padding:30px 26px;box-shadow:var(--shadow)}
   .step .num{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--sky),var(--lime));display:grid;place-items:center;font-weight:800;font-size:1.25rem;margin-bottom:16px}
   .step p{color:var(--ink-soft);font-size:.98rem}
-  .info-strip{margin-top:34px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);color:#fff;border-radius:24px;overflow:hidden}
+  .info-strip{margin-top:34px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--plum);color:#fff;border-radius:24px;overflow:hidden}
   .info-strip div{padding:22px 18px;text-align:center;border-inline-start:1px solid rgba(255,255,255,.12)}
   .info-strip div:first-child{border:0}
   .info-strip svg{width:26px;height:26px;color:var(--lime);margin:0 auto 8px}
@@ -127,7 +130,7 @@
   .clist{list-style:none;margin-bottom:26px}
   .clist li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid #ece6f5}
   .clist li:last-child{border:0}
-  .clist i{flex:none;width:36px;height:36px;border-radius:11px;background:var(--sky-soft);color:var(--aqua);display:grid;place-items:center;font-style:normal}
+  .clist i{flex:none;width:36px;height:36px;border-radius:11px;background:var(--sky-soft);color:var(--word);display:grid;place-items:center;font-style:normal}
   .clist i svg{width:18px;height:18px}
   .clist b{display:block}
   .clist span{color:var(--ink-soft);font-size:.94rem}
@@ -145,7 +148,7 @@
   .tag{position:absolute;top:16px;right:16px;background:var(--leaf-deep);color:#fff;font-size:.78rem;font-weight:800;padding:4px 12px;border-radius:999px;z-index:2}
   .tag.alt{background:#fff;color:var(--ink);right:auto;left:16px}
   .product .body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
-  .product .kind{font-size:.85rem;font-weight:700;color:var(--leaf-deep);margin-bottom:4px}
+  .product .kind{font-size:.85rem;font-weight:700;color:var(--word);margin-bottom:4px}
   .product p{color:var(--ink-soft);font-size:.96rem;flex:1;margin-bottom:20px}
   .product .btn{width:100%;justify-content:center}
   .fan{position:relative;width:100%;height:100%}
@@ -187,7 +190,7 @@
   .field{margin-bottom:14px}
   .field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:5px}
   .field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:1rem;padding:12px 14px;border-radius:13px;border:1.5px solid #e1d8ef;background:var(--cream);color:var(--ink);transition:border .2s,box-shadow .2s}
-  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(143,115,201,.18)}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--word);box-shadow:0 0 0 4px rgba(143,115,201,.18)}
   .req{color:#c53030;font-weight:800}
   .err{display:block;color:#d64545;font-size:.85rem;font-weight:500;margin-top:5px;min-height:0}
   .field input[dir="ltr"]{text-align:right}
@@ -197,7 +200,7 @@
   .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   form .btn{width:100%;justify-content:center;margin-top:4px}
 
-  footer{background:var(--ink);color:rgba(255,255,255,.72);font-size:.95rem;position:relative;overflow:hidden}
+  footer{background:var(--plum);color:rgba(255,255,255,.72);font-size:.95rem;position:relative;overflow:hidden}
   footer::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--sky),var(--lime),var(--leaf))}
   .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding:64px 0 44px}
   footer .logo{color:#fff;margin-bottom:16px}
@@ -217,11 +220,11 @@
   .f-hours{display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
   .f-hours b{color:#fff;font-weight:500}
   .f-bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px 0 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:.86rem;color:rgba(255,255,255,.55)}
-  .skip{position:absolute;top:-80px;right:12px;z-index:200;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}
+  .skip{position:absolute;top:-80px;right:12px;z-index:200;background:var(--plum);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}
   .skip:focus{top:12px}
   main:focus{outline:none}
   .form-note{margin:12px 0 0;font-size:.84rem;color:var(--ink-soft);text-align:center}
-  .form-note a{color:var(--leaf-deep)}
+  .form-note a{color:var(--word)}
   .f-legal a{color:rgba(255,255,255,.75);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
   .f-legal a:hover,.f-legal a:focus-visible{color:#fff}
   .credit{font-size:.8rem;letter-spacing:.02em;color:rgba(255,255,255,.6)}
@@ -250,6 +253,7 @@
   .stagger.in > *{opacity:1;transform:none}
 
   @media (max-width:980px){
+    .about::before{top:27%;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 12%);mask-image:linear-gradient(to bottom,transparent,#000 12%)}
     section{padding:64px 0}
     .nav .wrap{justify-content:flex-start;gap:12px}
     .burger{display:block;order:-1;margin-inline-start:-4px}
@@ -353,7 +357,7 @@
   <div class="wrap">
     <div>
       <span class="eyebrow eb-center reveal"><svg><use href="#i-leaf"/></svg>קליניקה לטיפול רגשי הוליסטי והנחיית הורים</span>
-      <h1><span class="brand">הכוח לצמוח<span class="sp" aria-hidden="true"><svg viewBox="0 0 40 50"><path d="M20 50 C20 38 18 28 22 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><g transform="translate(22 18) rotate(-35)"><path d="M0 0c7-8 18-8 23 0-6 8-17 8-23 0z" fill="currentColor"/></g><g transform="translate(21 24) rotate(200)"><path d="M0 0c6-7 15-7 19 0-5 7-14 7-19 0z" fill="currentColor" opacity=".75"/></g></svg></span></span>לשחרר את מה שעוצר, ולצמוח מבפנים</h1>
+      <h1><span class="brand">הכוח לצמוח<span class="sp" aria-hidden="true"><svg viewBox="0 0 40 50"><path d="M20 50 C20 38 18 28 22 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><g transform="translate(22 18) rotate(-35)"><path d="M0 0c7-8 18-8 23 0-6 8-17 8-23 0z" fill="currentColor"/></g><g transform="translate(21 24) rotate(200)"><path d="M0 0c6-7 15-7 19 0-5 7-14 7-19 0z" fill="currentColor" opacity=".75"/></g></svg></span></span>לשחרר את מה שחוסם, ולצמוח מבפנים</h1>
       <p class="lead reveal">טיפול רגשי ממוקד לנשים ונערות בשיטת הקינסיולוגיה: שחרור חסימות בתת המודע, חיבור בין גוף לנפש, ודרך מדויקת לשינוי אמיתי.</p>
       <div class="hero-ctas reveal">
         <a class="btn btn-primary" data-wa="שלום עדינה, אשמח לקבוע טיפול 🌿" href="#"><svg><use href="#i-wa"/></svg>לקביעת טיפול</a>
@@ -365,10 +369,8 @@
         <div><svg><use href="#i-video"/></svg>טיפולים גם בזום</div>
       </div>
     </div>
-    <div class="hero-visual reveal" aria-hidden="true">
-      <img class="hcard c1" src="images/card3.jpg" alt="">
-      <img class="book" src="images/book-tzmichat.jpg" alt="">
-      <img class="hcard c2" src="images/card1.jpg" alt="">
+    <div class="hero-visual reveal">
+      <figure class="portrait"><img src="images/adina.jpg" alt="עדינה מסטבאום, מטפלת רגשית הוליסטית" width="1100" height="1467" fetchpriority="high"></figure>
     </div>
   </div>
   <svg class="clouds" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
