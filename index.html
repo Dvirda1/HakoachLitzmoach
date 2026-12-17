@@ -110,6 +110,27 @@
   .step{background:#fff;border-radius:22px;padding:30px 26px;box-shadow:var(--shadow)}
   .step .num{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--sky),var(--lime));display:grid;place-items:center;font-weight:800;font-size:1.25rem;margin-bottom:16px}
   .step p{color:var(--ink-soft);font-size:.98rem}
+  .recs{margin-top:56px}
+  .recs-title{text-align:center;font-size:1.4rem;margin-bottom:12px}
+  .recs-box{position:relative;display:flex;align-items:center;gap:12px}
+  .recs-row{flex:1;min-width:0;display:flex;align-items:flex-start;overflow-y:hidden;overscroll-behavior-x:contain;transition:height .35s var(--ease);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:10px 14px 40px;scroll-padding-inline:14px;scrollbar-width:none}
+  .recs-row::-webkit-scrollbar{display:none}
+  .rec{flex:0 0 calc((100% - 44px)/3);scroll-snap-align:start;margin:0;position:relative;background:#fff;border:1px solid var(--lime);border-radius:22px;padding:36px 24px 22px;box-shadow:0 10px 22px -14px rgba(59,45,92,.35);display:flex;flex-direction:column;gap:18px;text-align:center}
+  .rec::before{content:"”";position:absolute;top:10px;left:50%;transform:translateX(-50%);font:3.4rem/1 Georgia,serif;color:var(--sky)}
+  .rec blockquote{margin:0;font-size:.97rem;line-height:1.7;color:var(--ink);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;max-height:calc(1.7em * 5)}
+  .rec.open blockquote{display:block;-webkit-line-clamp:unset;max-height:none}
+  .recs-short .rec{padding-top:30px;gap:12px}
+  .recs-row.measuring{align-items:flex-start!important;transition:none}
+  .recs-short .rec blockquote{-webkit-line-clamp:3;max-height:calc(1.7em * 3)}
+  .rec-more{align-self:center;background:none;border:0;padding:2px 6px;font:inherit;font-size:.88rem;font-weight:700;color:var(--leaf-deep);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+  .rec-more[hidden],.rec figcaption.anon{display:none}
+  .rec figcaption{margin-top:auto;font-weight:800;font-size:.95rem;color:var(--word)}
+  .rec figcaption::before{content:"– "}
+  .rec figcaption.anon::before{content:none}
+  .recs-btn{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--lime);background:#fff;box-shadow:var(--shadow);display:grid;place-items:center;cursor:pointer;transition:opacity .2s,transform .2s}
+  .recs-btn:hover{transform:scale(1.06)}
+  .recs-btn:disabled{opacity:.35;cursor:default;transform:none}
+  .recs-btn svg{width:20px;height:20px;fill:none;stroke:var(--leaf-deep);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
   .info-strip{margin-top:34px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--plum);color:#fff;border-radius:24px;overflow:hidden}
   .info-strip div{padding:22px 18px;text-align:center;border-inline-start:1px solid rgba(255,255,255,.12)}
   .info-strip div:first-child{border:0}
@@ -253,6 +274,17 @@
   .stagger.in > *{opacity:1;transform:none}
 
   @media (max-width:980px){
+    .recs-box{display:block;margin-inline:-12px}
+    .recs-row{gap:10px;padding:10px 4px 30px;scroll-padding-inline:4px;align-items:flex-start}
+    .rec{flex:0 0 calc((100% - 10px)/2);padding:30px 12px 16px;gap:10px;border-radius:18px}
+    .rec::before{font-size:2.4rem;top:6px}
+    .rec blockquote{font-size:.88rem;line-height:1.6;-webkit-line-clamp:7;max-height:calc(1.6em * 7)}
+    .recs-short .rec blockquote{-webkit-line-clamp:4;max-height:calc(1.6em * 4)}
+    .rec figcaption{font-size:.86rem}
+    .recs-btn{position:absolute;z-index:2;top:-44px;width:34px;height:34px}
+    .recs-btn.prev{right:16px}
+    .recs-btn.next{left:16px}
+    .recs-btn svg{width:16px;height:16px}
     .about::before{top:27%;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 12%);mask-image:linear-gradient(to bottom,transparent,#000 12%)}
     section{padding:64px 0}
     .nav .wrap{justify-content:flex-start;gap:12px}
@@ -421,6 +453,51 @@
       <div><svg><use href="#i-pin"/></svg><b>שדרות</b><span>רח' אהוד מנור 2</span></div>
       <div><svg><use href="#i-video"/></svg><b>זום</b><span>טיפול מכל מקום</span></div>
     </div>
+    <div class="recs reveal">
+      <h3 class="recs-title">מה אומרים עליי</h3>
+      <div class="recs-box">
+        <button class="recs-btn prev" type="button" aria-label="ההמלצה הקודמת"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <div class="recs-row" tabindex="0" aria-label="המלצות">
+          <figure class="rec"><blockquote>תודה<br>כל הזמן רוצה להתקשר אלייך לספר לך מה קורה איתי. לעדכן אותך..<br>לשתף אותך איך נפתחו לי החיים, ברוך ה׳ ואיך אני רק מתקדמת ופורחת.... ופשוט- חיה..!! ומודה לבורא עולם!!<br>אז עכשיו זאת ההזדמנות..! (:<br>חבה לך תודה עמוקה ועצומה, מעריכה וזוכרת..<br>נפעמת כל פעם מחדש..<br>מאחלת לך המון בהצלחה בהמשך, שתמשיכי לתת ולהציל אנשים, שתזכי לעשות תפניות מבורכות בכל מי שצריך..<br>אוהבת אותך מכל הלב!<br>ותודה..!</blockquote><figcaption>מור</figcaption></figure>
+          <figure class="rec"><blockquote>ממש כח המחשבה! אני חושבת ברבע שעה האחרונה לסגנן לך הודעה והנה את כתבת. אני תמיד מתרגשת לראות איך זה עובד<br><br>תודה לך , מגיע לך באהבה רבה ויותר מכך, הבנות מאד נהנו שהיית איתנו<br><br>ואגב.. אתמול חזרתי הביתה ואני מגלה את הקטנה שלי ערה, מחכה לי עם חום!<br>לא יודעת מאיפה זה נפל עלי... לילה מעייף ועוד אחרי יום מתיש ובזכותך לקחתי את החום בפרופורציה.. במידת האפשר<br>שוב יישר כח.</blockquote><figcaption>חלי</figcaption></figure>
+          <figure class="rec"><blockquote>תודה עדינה! ברוך ה' אני מרגישה טוב😊 עוד לא מצאתי עבודה .. אבל אני חייבת לומר לך שמבחינת העמדה הנפשית שלי אני חושבת שאני במקום אחר. דיברתי עם מנהלת והיא שאלה על משמעת, ויצא לי לומר שהיתה לי כיתה אחת כזו. אני מתכוונת לומר שזה היה נשמע מאד טבעי ושמתי את זה במקום הנכון לו. ועובדה שהתגובה שלה היתה- טוב, לכולנו יש כיתה שפחות הסתדרנו איתה...</blockquote><figcaption>יעלה</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה יקרה! תודה שהרמת אותי מהמקום הכי נמוך שהייתי בו..תודה שהכנסת לי שמחה לחיים בזמן שראיתי רק כאב ועצב.<br>תודה ששמעת,הקשבת ומצאת פתרונות..מעריכה מאוד! מתנצלת אם פגעתי באחד מהטיפולים שלנו.. גמר חתימה טובה וים של הצלחה..ניפגש בקרוב❤</blockquote><figcaption>אליה</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה יקרה! מה שלומך?<br>חייבת לשתף אותך שחזרתי מנופש יחד עם בעלי.. בלי הילדים בכלל☺ וברוך ה' מרגישה שעשיתי ⁦✔⁩ענק ועוד צעד קטן של התגברות. וללא ספק את זאת שעזרת לי להגיע אל הצעד הזה! תודה רבה רבה! תמיד מברכת אותך ומודה..❤</blockquote><figcaption>מרים</figcaption></figure>
+          <figure class="rec"><blockquote>הייתי אצלך עבור הבת הקטנה שלי – בת 5. היא הייתה מאד נסערת ולא רגועה בבית ובגן. ב"ה יש שיפור עצום – אחרי טיפול אחד. היא הרבה יותר רגועה ונינוחה ב"ה. היא יכולה ליהנות ואפשר ליהנות ממנה. אחותי שאלה אותי: "מה עשית לה?"</blockquote><figcaption>טלי</figcaption></figure>
+          <figure class="rec"><blockquote>המון תודה לך על הכל כל הטיפולים והתהליך וב׳ה מקווה שאעלה על דרך המלך ואמשיך לראות שינויים ואגיע לידי ולמטרה הסופית ב׳ה<br>אז תודה רבה !!!! בלי נדר נשתמע<br>בשורות טובות והערכה רבה . בכיף !!! זה מעמקי הלב!!</blockquote><figcaption>נויה</figcaption></figure>
+          <figure class="rec"><blockquote>אני נדהמת<br>ליאת חזרה מבית הספר מרוגשת מזה שהיא סיימה את כל שיעורי הבית בכיתה! (חלק לא סיימו, בד״כ היא ביניהן)<br>אמנם היא חזרה רטובה אבל היא נכנסה לשטוף את עצמה בלי בעיה... מרגישה את הרוגע. מדהים.</blockquote><figcaption>הדס</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה יקרה, ברוך ה' אנחנו אחרי. בחסדי ה', הדסי מקסימה והיה טוב הרבה יותר ממה שדמיינתי. הדסי עוברת דרך הקושי ומתמודדת איתו. ואני מרגישה בטוחה ושאנחנו ממש יחד . הלוואי שימשיך ככה. רוב תודות!</blockquote><figcaption>יעלי</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה היקרה, גמר חתימה טובה.<br>תודה לך על ההזדמנות לעצור,להיות קשובה יותר<br>לעצמי.<br>שנזכה להמשיך לשאוף ולהגיע אל הנחת והרוגע.<br>ולצמצם פערים בין מה שאנחנו לבין מי שאנחנו חושבים שאנחנו.<br>מעריכה מאוד 😍</blockquote><figcaption>אביה</figcaption></figure>
+          <figure class="rec"><blockquote>שמחה לבשר שהחל מיום ראשון הקרוב אתחיל את עבודתי החדשה בחברה מדהימה . עדיין יש קצת אי שקט וחששות אך אני מאמינה שהן תתפוגגנה עם הזמן<br>תודה רבה על הכל אין ספק שנתת לי את הכח לצמוח</blockquote><figcaption>תהל</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה היקרה תודה<br>הייתי אצל חמותי ובאמת הצלחתי לקבל אותה. וירד לי הלחץ מדרכי הנשימה והגרון. תודה רבה!!!<br>עדינה<br>ב"ה ובעזרתך, אחרי פגישה אחת - המצב שלי מאד השתפר. יישר כח.</blockquote><figcaption>שולה</figcaption></figure>
+          <figure class="rec"><blockquote>נולד לי נסיך קטן💙 רציתי להגיד לך תודה ענקית על הכל!! על התמיכה על הליווי על הכל!!! זה באמת גם בזכותך !! תודה רבה רבה רבה על הכל! ואנחנו ניפגש💙💙💙</blockquote><figcaption>חנה מויאל</figcaption></figure>
+          <figure class="rec"><blockquote>היי לא תאמיני עשיתי  MRI פחדתי מאוד בגלל הקלסטרופוביה בתוך המכשיר עשיתי דמיון מודרך ודמיינתי שאת מדברת ומרגיעה אותי וכך הצלחתי לסיים את הבדיקה חג שמח.</blockquote><figcaption>בתיה</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה יקרה רציתי לעדכן אני אחרי הניתוח<br>ברוך ה' הצלחתי לשחרר ובאמת שהלך בסדר<br>אני מודה לך על כל אורך הדרך איתך<br>ועל זה שאת פשוט מחזקת אותי כל פעם מחדש❤</blockquote><figcaption>עדן</figcaption></figure>
+          <figure class="rec"><blockquote>היי שלום עדינה,<br>רציתי לומר שהטיפול במלאכי התינוק (הנכד של חנה שנהב)<br>עזר לנו וב"ה הוא מרגיש טוב וממש רגוע ב"ה<br>תודה רבה מכל הלב❤<br>הרבה הצלחה לך בכל</blockquote><figcaption>תמר</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה היקרה💞<br>אני מרגישה טוב יותר ברוך ה'!!! יחד עם העבודה איתך והאמונה בה' המשבר הזה יחלוף ויצמיח אותי גבוה יותר מקודם.<br>תודה לך,נפלאה🥰</blockquote><figcaption>רבקה גלייב</figcaption></figure>
+          <figure class="rec"><blockquote>אני רוצה לשתף אותך. הייתי אצלך לפני שנה לשני טיפולים. ב"ה עזרת לי מאד לשפר את הבטחון העצמי שלי. הצלחתי להתחתן ב"ה ולהקים משפחה.</blockquote><figcaption>תהילה</figcaption></figure>
+          <figure class="rec"><blockquote>אני מרגישה מצוין. הקלה ממש. מתרגשת אבל זה טבעי.. יש לך זכות לשמח אנשים ולהקל מעליהם את המשא הכבד שלעתים הם סוחבים.<br>מעריכה מאוד.</blockquote><figcaption>צוריה</figcaption></figure>
+          <figure class="rec"><blockquote>תודה עדינה. היה לי מאד עוצמתי אמש. מרגישה באמת משוחררת יותר, כאילו יותר קלה.... ישר כח עצום. מאמינה שעוד נשתמע.<br>להתראות.</blockquote><figcaption>נעמה</figcaption></figure>
+          <figure class="rec"><blockquote>שבוע טוב וחנוכה שמח,<br>רציתי לשתפך כי חל שיפור משמעותי בתפקודו של בניה..כבר למחרת הטיפול השיפור החל..<br>שנשמע בשורות טובות,</blockquote><figcaption>מרי</figcaption></figure>
+          <figure class="rec"><blockquote>תודה רבה עדינה!!<br>רק אשתף אותך שב׳ה אני ממש ממש יותר טוב! תודה רבה רבה! עזרת לי מאוד! ומאמינה שנפגש עוד:)<br>שבת שלום!</blockquote><figcaption>מוריה</figcaption></figure>
+          <figure class="rec"><blockquote>אגב אחרי השיחה אתמול הרגשתי ממש טוב ועשיתי בזרימה ובנחת את כל מה שתכננתי בבוקר לפני השיחה ולא הצלחתי לעשות.</blockquote><figcaption>גפן</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה..בוקר טוב!<br>יש לציין שמיד אחרי פגישתנו נרגעתי ממש ב''ה..והרבה מחשבות חיוביות..<br>אני עדיין מחכה ללידה🤣💕</blockquote><figcaption>תיקי</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה ממש רציתי לכתוב לך אבל ברח לי מהראש.. ב"ה התארסתי ומרגישה שיש לך ממש חלק בזה אז תודה רבה!</blockquote><figcaption>יונית</figcaption></figure>
+          <figure class="rec"><blockquote>היי מועדים לשמחה אני רוצה להגיד לך שהטיפול לאביב ממש עזר. אני מאוד מרוצה תודה רבה לך.</blockquote><figcaption>כנרת גינת</figcaption></figure>
+          <figure class="rec"><blockquote>שלום עדינה יקרה !<br>מה שלומך?<br>תודה רבה על המפגש איתך!!!! החזרת לנו את החיים למסלולם ברוך ה'</blockquote><figcaption>מלי</figcaption></figure>
+          <figure class="rec"><blockquote>שבת שלום יקרה!<br>עזרת לי מאוד בהורדת הלחץ בבית!  אני מרגישה רגועה  יותר!<br>תודה רבה!!!</blockquote><figcaption>ליה</figcaption></figure>
+          <figure class="rec"><blockquote>ב"ה אני מרגישה יותר טוב ומאד מעודדת. תודה רבה לך על כל העזרה והדאגה. שבת שלום,</blockquote><figcaption>לידור</figcaption></figure>
+          <figure class="rec"><blockquote>תודה רבה לך על שינוי פלא .. מודה לך מקרב לב על העבודת קודש שלך 🙏🏼</blockquote><figcaption>אורגד תורג'מן</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה יקרה..<br>רציתי לספר לך שלגבי אליה..(עשיתי טיפול אצלך)<br>יש רק שיפור ב''ה!</blockquote><figcaption>רינת</figcaption></figure>
+          <figure class="rec"><blockquote>הגעתי אליך לפגישה אחת ואני מרגישה בנפש שזהו! תודה על הצוהר והבהירות.</blockquote><figcaption>עמיה</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה היקרה<br>ישר כוח<br>את עושה עבודת קודש<br>תודה על הרבה רגעים שהיית עימי</blockquote><figcaption>דינה</figcaption></figure>
+          <figure class="rec"><blockquote>רציתי להגיד לך תודה רבה על הטיפול המדהים. ממש עזרת לי</blockquote><figcaption>מוריה שנהב</figcaption></figure>
+          <figure class="rec"><blockquote>היום נזכרתי שלא עדכנתי אותך<br>שהפגישה ממש עזרה לי<br>תודה</blockquote><figcaption>עדי כהן</figcaption></figure>
+          <figure class="rec"><blockquote>תודה אהובה, הפגישה הקודמת עזרה מאד!</blockquote><figcaption>שולי</figcaption></figure>
+        </div>
+        <button class="recs-btn next" type="button" aria-label="ההמלצה הבאה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -451,6 +528,20 @@
           <li><i><svg><use href="#i-mic"/></svg></i><div><b>הפודקאסט "הורות מצמיחה"</b><span>שיחות וכלים להורות מקרבת</span></div></li>
         </ul>
         <a class="btn btn-primary" data-wa="שלום עדינה, אשמח לשמוע פרטים על הקורסים וההכשרה 🎓" href="#"><svg><use href="#i-wa"/></svg>לפרטים על הקורסים</a>
+      </div>
+    </div>
+    <div class="recs recs-short reveal">
+      <h3 class="recs-title">מה אומרים עליי</h3>
+      <div class="recs-box">
+        <button class="recs-btn prev" type="button" aria-label="ההמלצה הקודמת"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <div class="recs-row" tabindex="0" aria-label="המלצות">
+          <figure class="rec"><blockquote>בוקר נפלא , ברשותך, משוב על השיעור אתמול, היה מוצלח, אנרגיות טובות , לימוד טכניקה ויישומה, והחזרה על ההרפיה, היתה במקומה.</blockquote><figcaption>עירית</figcaption></figure>
+          <figure class="rec"><blockquote>שכחתי להגיד לך ככה באופן אישי יותר, ישר כח על ערב מושקע ומהמם אתמול. אומנם לא נשארתי להרצאה השנייה הייתי ממש עייפה... אבל הראשונה היתה ממש תותחית.. קיבלתי ממש כלים למדתי הרבה.<br>אשרייך!!!</blockquote><figcaption class="anon" aria-hidden="true">&nbsp;</figcaption></figure>
+          <figure class="rec"><blockquote>עדינה בוקר טוב. ראשית היה אתמול מאד מעניין. רציתי לשאול אם יש מצב להוסיף עוד סדרה של 3 שיעורים?</blockquote><figcaption>מרים</figcaption></figure>
+          <figure class="rec"><blockquote>תודה על הרצאות מעלפות כמו תמיד, נהניתי במיוחד מההרצאה הראשונה..</blockquote><figcaption class="anon" aria-hidden="true">&nbsp;</figcaption></figure>
+          <figure class="rec"><blockquote>היה אתמול נפלא בסדנא ,ברוכה תהיי.</blockquote><figcaption>דורית</figcaption></figure>
+        </div>
+        <button class="recs-btn next" type="button" aria-label="ההמלצה הבאה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
       </div>
     </div>
   </div>
@@ -721,6 +812,25 @@
     if (!name || !phoneOk || !topic) { (!name ? f.name : !phoneOk ? f.phone : f.topic).focus(); return; }
     const msg = `שלום עדינה 🌿\nשם: ${name}\nטלפון: ${phone}\nנושא: ${f.topic.value}` + (f.msg.value.trim() ? `\nמידע נוסף: ${f.msg.value.trim()}` : "");
     window.open(waLink(msg), "_blank", "noopener");
+  });
+
+  // recommendations: arrow buttons scroll one card (RTL aware)
+  document.querySelectorAll('.recs-box').forEach(box=>{
+    const row=box.querySelector('.recs-row'), prev=box.querySelector('.prev'), next=box.querySelector('.next');
+    const step=()=>row.querySelector('.rec').getBoundingClientRect().width+22;
+    const fit=()=>{row.classList.add('measuring'); const r=row.getBoundingClientRect(); let h=0; row.querySelectorAll('.rec').forEach(c=>{const b=c.getBoundingClientRect(); if(b.right>r.left+8&&b.left<r.right-8) h=Math.max(h,c.offsetHeight);}); row.classList.remove('measuring'); if(h) row.style.height=(h+50)+'px';};
+    let ft; const sync=()=>{const max=row.scrollWidth-row.clientWidth, x=Math.abs(row.scrollLeft); prev.disabled=x<10; next.disabled=x>max-10; clearTimeout(ft); ft=setTimeout(fit,120);};
+    prev.addEventListener('click',()=>row.scrollBy({left:step()}));
+    next.addEventListener('click',()=>row.scrollBy({left:-step()}));
+    row.addEventListener('scroll',sync,{passive:true}); addEventListener('resize',sync); sync();
+    row.querySelectorAll('.rec').forEach(c=>{
+      const q=c.querySelector('blockquote'), b=document.createElement('button');
+      b.type='button'; b.className='rec-more'; b.textContent='להמשך קריאה';
+      c.insertBefore(b,c.querySelector('figcaption'));
+      b.addEventListener('click',()=>{const o=c.classList.toggle('open'); b.textContent=o?'סגירה':'להמשך קריאה'; fit();});
+    });
+    const check=()=>row.querySelectorAll('.rec:not(.open)').forEach(c=>{const q=c.querySelector('blockquote'); c.querySelector('.rec-more').hidden=q.scrollHeight<=q.clientHeight+2;});
+    addEventListener('load',()=>{check();sync();}); addEventListener('resize',check); document.fonts&&document.fonts.ready.then(()=>{check();sync();}); check();
   });
 </script>
 </body>
